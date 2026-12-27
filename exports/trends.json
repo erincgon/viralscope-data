@@ -2,16 +2,16 @@
   "meta": {
     "engine": "ViralScope Engine",
     "version": "1.0.0",
-    "generated_at": "2026-12-27T04:14:09.476705+00:00",
-    "total_trends": 52,
+    "generated_at": "2026-12-27T17:46:24.841843+00:00",
+    "total_trends": 81,
     "analytics": {
-      "total_trends": 52,
-      "avg_viral_score": 60.4,
-      "avg_confidence_score": 58.2,
+      "total_trends": 81,
+      "avg_viral_score": 58.4,
+      "avg_confidence_score": 59.2,
       "top_category": "Short-Form",
-      "top_platform": "TikTok",
+      "top_platform": "YouTube",
       "extreme_growth_count": 0,
-      "low_competition_count": 13,
+      "low_competition_count": 10,
       "engine": "rule_based"
     },
     "scraper_stats": {
@@ -25,7 +25,7 @@
         },
         "youtube_trending": {
           "success": true,
-          "trends_count": 0
+          "trends_count": 24
         },
         "reddit_trending": {
           "success": true,
@@ -37,7 +37,7 @@
         },
         "ai_creator_trends": {
           "success": true,
-          "trends_count": 6
+          "trends_count": 14
         },
         "shorts_reels_niches": {
           "success": true,
@@ -45,91 +45,28 @@
         },
         "emerging_creator_topics": {
           "success": true,
-          "trends_count": 14
+          "trends_count": 11
         }
       }
     }
   },
   "trends": [
     {
-      "title": "nfc east",
+      "title": "harrison wallace",
       "category": "News",
       "description": "Trending on Google Search in US (rank #1)",
       "source": "google_trends",
-      "id": "095a73cc-65d2-4b27-a7ac-88a15e98fc21",
-      "viral_score": 71,
-      "confidence_score": 73,
-      "growth_velocity": "High",
-      "competition_level": "Very High",
-      "saturation_risk": "Medium",
-      "best_platform": "YouTube",
-      "thumbnail_text": "NFC EAST",
-      "hashtags": [
-        "#nfc",
-        "#east",
-        "#Viral",
-        "#Trending",
-        "#FYP",
-        "#YouTube",
-        "#ViralScope"
-      ],
-      "hook_ideas": [
-        "Stop scrolling — nfc east is the next viral wave",
-        "POV: nfc east changed everything",
-        "Nobody expected nfc east to explode"
-      ],
-      "ai_analysis": "'nfc east' shows high growth on YouTube with viral score 71/99. Competition is very high and saturation risk is medium. Act within 48–72 hours to capture peak algorithmic lift.",
-      "creator_insights": [
-        "Growth velocity is High — publish within 48h to ride the wave",
-        "Competition is Very High — differentiate with a unique POV or niche angle",
-        "Saturation risk is Medium — find a micro-niche sub-angle to avoid saturation",
-        "Primary platform signal: YouTube — optimize format for that algorithm"
-      ],
-      "raw_signals": {
-        "link": "https://trends.google.com/trending/rss?geo=US",
-        "geo": "US",
-        "google_rank": 1,
-        "traffic": "1000+",
-        "signal_type": "search_spike",
-        "velocity_hint": "extreme",
-        "source_mentions": 1,
-        "merged_sources": [
-          "google_trends"
-        ],
-        "scoring": {
-          "keyword_popularity": 92.5,
-          "trend_velocity": 99,
-          "reddit_engagement": 45.0,
-          "youtube_position": 45.0,
-          "google_trends_rank": 93,
-          "tiktok_hashtag": 48.0,
-          "engagement_potential": 74.6,
-          "growth_score": 79.5,
-          "competition_score": 80.0,
-          "saturation_score": 61.0,
-          "creator_opportunity_score": 58.3,
-          "cross_source_boost": 0.0
-        }
-      },
-      "created_at": "2026-12-27T04:13:41.150830+00:00"
-    },
-    {
-      "title": "new york giants",
-      "category": "News",
-      "description": "Trending on Google Search in US (rank #2)",
-      "source": "google_trends",
-      "id": "094a7ccd-ab7f-4b10-82f0-7d4ad82018b9",
-      "viral_score": 71,
+      "id": "34511469-cb24-46b8-b477-6616ded371af",
+      "viral_score": 72,
       "confidence_score": 73,
       "growth_velocity": "High",
       "competition_level": "Very High",
       "saturation_risk": "High",
       "best_platform": "YouTube",
-      "thumbnail_text": "GOING VIRAL NOW",
+      "thumbnail_text": "NEW VIRAL TREND",
       "hashtags": [
-        "#new",
-        "#york",
-        "#giants",
+        "#harrison",
+        "#wallace",
         "#Viral",
         "#Trending",
         "#FYP",
@@ -137,11 +74,11 @@
         "#ViralScope"
       ],
       "hook_ideas": [
-        "The new york giants trend creators don't want you to miss",
-        "Stop scrolling — new york giants is the next viral wave",
-        "POV: new york giants changed everything"
+        "Nobody expected harrison wallace to explode",
+        "This harrison wallace trend is everywhere",
+        "I tried harrison wallace for 7 days — here's what happened"
       ],
-      "ai_analysis": "'new york giants' shows high growth on YouTube with viral score 71/99. Competition is very high and saturation risk is high. Act within 48–72 hours to capture peak algorithmic lift.",
+      "ai_analysis": "'harrison wallace' shows high growth on YouTube with viral score 72/99. Competition is very high and saturation risk is high. Act within 48–72 hours to capture peak algorithmic lift.",
       "creator_insights": [
         "Growth velocity is High — publish within 48h to ride the wave",
         "Competition is Very High — differentiate with a unique POV or niche angle",
@@ -151,8 +88,8 @@
       "raw_signals": {
         "link": "https://trends.google.com/trending/rss?geo=US",
         "geo": "US",
-        "google_rank": 2,
-        "traffic": "2000+",
+        "google_rank": 1,
+        "traffic": "200+",
         "signal_type": "search_spike",
         "velocity_hint": "extreme",
         "source_mentions": 1,
@@ -160,39 +97,39 @@
           "google_trends"
         ],
         "scoring": {
-          "keyword_popularity": 95.0,
+          "keyword_popularity": 96.5,
           "trend_velocity": 99,
           "reddit_engagement": 45.0,
           "youtube_position": 45.0,
-          "google_trends_rank": 89,
+          "google_trends_rank": 93,
           "tiktok_hashtag": 48.0,
-          "engagement_potential": 75.2,
-          "growth_score": 78.7,
+          "engagement_potential": 75.6,
+          "growth_score": 79.5,
           "competition_score": 80.0,
-          "saturation_score": 72.0,
-          "creator_opportunity_score": 56.0,
+          "saturation_score": 67.0,
+          "creator_opportunity_score": 57.3,
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:13:41.150879+00:00"
+      "created_at": "2026-12-27T17:45:55.970679+00:00"
     },
     {
-      "title": "netflix mature thriller weekly views",
+      "title": "will howard steelers",
       "category": "News",
-      "description": "Trending on Google Search in US (rank #4)",
+      "description": "Trending on Google Search in US (rank #2)",
       "source": "google_trends",
-      "id": "f6c39171-3bf2-4603-a4e8-ae5a4ad2a3f8",
-      "viral_score": 71,
+      "id": "97114dae-4d1b-4464-88f1-563de08008aa",
+      "viral_score": 72,
       "confidence_score": 73,
       "growth_velocity": "High",
       "competition_level": "Very High",
       "saturation_risk": "Medium",
       "best_platform": "YouTube",
-      "thumbnail_text": "NETFLIX MATURE THRILLER",
+      "thumbnail_text": "YOU NEED TO SEE THIS",
       "hashtags": [
-        "#netflix",
-        "#mature",
-        "#thriller",
+        "#will",
+        "#howard",
+        "#steelers",
         "#Viral",
         "#Trending",
         "#FYP",
@@ -200,11 +137,11 @@
         "#ViralScope"
       ],
       "hook_ideas": [
-        "Stop scrolling — netflix mature thriller is the next viral wave",
-        "POV: netflix mature thriller changed everything",
-        "Nobody expected netflix mature thriller to explode"
+        "I tried will howard steelers for 7 days — here's what happened",
+        "Why will howard steelers is blowing up right now",
+        "The will howard steelers trend creators don't want you to miss"
       ],
-      "ai_analysis": "'netflix mature thriller' shows high growth on YouTube with viral score 71/99. Competition is very high and saturation risk is medium. Act within 48–72 hours to capture peak algorithmic lift.",
+      "ai_analysis": "'will howard steelers' shows high growth on YouTube with viral score 72/99. Competition is very high and saturation risk is medium. Act within 48–72 hours to capture peak algorithmic lift.",
       "creator_insights": [
         "Growth velocity is High — publish within 48h to ride the wave",
         "Competition is Very High — differentiate with a unique POV or niche angle",
@@ -214,10 +151,10 @@
       "raw_signals": {
         "link": "https://trends.google.com/trending/rss?geo=US",
         "geo": "US",
-        "google_rank": 4,
-        "traffic": "200+",
+        "google_rank": 2,
+        "traffic": "500+",
         "signal_type": "search_spike",
-        "velocity_hint": "high",
+        "velocity_hint": "extreme",
         "source_mentions": 1,
         "merged_sources": [
           "google_trends"
@@ -227,34 +164,34 @@
           "trend_velocity": 99,
           "reddit_engagement": 45.0,
           "youtube_position": 45.0,
-          "google_trends_rank": 81,
+          "google_trends_rank": 89,
           "tiktok_hashtag": 48.0,
           "engagement_potential": 76.2,
-          "growth_score": 77.1,
+          "growth_score": 78.7,
           "competition_score": 80.0,
-          "saturation_score": 61.0,
-          "creator_opportunity_score": 57.8,
+          "saturation_score": 62.0,
+          "creator_opportunity_score": 58.2,
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:13:41.150950+00:00"
+      "created_at": "2026-12-27T17:45:55.970703+00:00"
     },
     {
-      "title": "giants record",
+      "title": "howie long",
       "category": "News",
       "description": "Trending on Google Search in US (rank #3)",
       "source": "google_trends",
-      "id": "3a7666b3-3b40-46ba-9e2a-e19e39467e17",
+      "id": "41c353f8-0c2a-417d-ba27-9d87608ff69f",
       "viral_score": 70,
       "confidence_score": 72,
       "growth_velocity": "High",
       "competition_level": "Very High",
       "saturation_risk": "High",
       "best_platform": "YouTube",
-      "thumbnail_text": "TREND ALERT",
+      "thumbnail_text": "NEW VIRAL TREND",
       "hashtags": [
-        "#giants",
-        "#record",
+        "#howie",
+        "#long",
         "#Viral",
         "#Trending",
         "#FYP",
@@ -262,11 +199,11 @@
         "#ViralScope"
       ],
       "hook_ideas": [
-        "Why giants record is blowing up right now",
-        "The giants record trend creators don't want you to miss",
-        "Stop scrolling — giants record is the next viral wave"
+        "Nobody expected howie long to explode",
+        "This howie long trend is everywhere",
+        "I tried howie long for 7 days — here's what happened"
       ],
-      "ai_analysis": "'giants record' shows high growth on YouTube with viral score 70/99. Competition is very high and saturation risk is high. Act within 48–72 hours to capture peak algorithmic lift.",
+      "ai_analysis": "'howie long' shows high growth on YouTube with viral score 70/99. Competition is very high and saturation risk is high. Act within 48–72 hours to capture peak algorithmic lift.",
       "creator_insights": [
         "Growth velocity is High — publish within 48h to ride the wave",
         "Competition is Very High — differentiate with a unique POV or niche angle",
@@ -277,7 +214,7 @@
         "link": "https://trends.google.com/trending/rss?geo=US",
         "geo": "US",
         "google_rank": 3,
-        "traffic": "500+",
+        "traffic": "1000+",
         "signal_type": "search_spike",
         "velocity_hint": "extreme",
         "source_mentions": 1,
@@ -294,29 +231,29 @@
           "engagement_potential": 74.9,
           "growth_score": 77.9,
           "competition_score": 80.0,
-          "saturation_score": 67.0,
-          "creator_opportunity_score": 56.6,
+          "saturation_score": 68.0,
+          "creator_opportunity_score": 56.4,
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:13:41.150907+00:00"
+      "created_at": "2026-12-27T17:45:55.970714+00:00"
     },
     {
-      "title": "brook lopez",
+      "title": "israel protests",
       "category": "News",
-      "description": "Trending on Google Search in US (rank #5)",
+      "description": "Trending on Google Search in US (rank #4)",
       "source": "google_trends",
-      "id": "dc7e3895-8e31-4905-8751-6f7fbc815f94",
+      "id": "d078a398-5886-428f-8000-b976325defd3",
       "viral_score": 69,
       "confidence_score": 71,
       "growth_velocity": "High",
       "competition_level": "Very High",
-      "saturation_risk": "Medium",
+      "saturation_risk": "High",
       "best_platform": "YouTube",
-      "thumbnail_text": "GOING VIRAL NOW",
+      "thumbnail_text": "THIS IS BLOWING UP",
       "hashtags": [
-        "#brook",
-        "#lopez",
+        "#israel",
+        "#protests",
         "#Viral",
         "#Trending",
         "#FYP",
@@ -324,22 +261,85 @@
         "#ViralScope"
       ],
       "hook_ideas": [
-        "The brook lopez trend creators don't want you to miss",
-        "Stop scrolling — brook lopez is the next viral wave",
-        "POV: brook lopez changed everything"
+        "POV: israel protests changed everything",
+        "Nobody expected israel protests to explode",
+        "This israel protests trend is everywhere"
       ],
-      "ai_analysis": "'brook lopez' shows high growth on YouTube with viral score 69/99. Competition is very high and saturation risk is medium. Act within 48–72 hours to capture peak algorithmic lift.",
+      "ai_analysis": "'israel protests' shows high growth on YouTube with viral score 69/99. Competition is very high and saturation risk is high. Act within 48–72 hours to capture peak algorithmic lift.",
       "creator_insights": [
         "Growth velocity is High — publish within 48h to ride the wave",
         "Competition is Very High — differentiate with a unique POV or niche angle",
-        "Saturation risk is Medium — find a micro-niche sub-angle to avoid saturation",
+        "Saturation risk is High — find a micro-niche sub-angle to avoid saturation",
+        "Primary platform signal: YouTube — optimize format for that algorithm"
+      ],
+      "raw_signals": {
+        "link": "https://trends.google.com/trending/rss?geo=US",
+        "geo": "US",
+        "google_rank": 4,
+        "traffic": "200+",
+        "signal_type": "search_spike",
+        "velocity_hint": "high",
+        "source_mentions": 1,
+        "merged_sources": [
+          "google_trends"
+        ],
+        "scoring": {
+          "keyword_popularity": 92.0,
+          "trend_velocity": 99,
+          "reddit_engagement": 45.0,
+          "youtube_position": 45.0,
+          "google_trends_rank": 81,
+          "tiktok_hashtag": 48.0,
+          "engagement_potential": 74.5,
+          "growth_score": 77.1,
+          "competition_score": 80.0,
+          "saturation_score": 70.0,
+          "creator_opportunity_score": 55.6,
+          "cross_source_boost": 0.0
+        }
+      },
+      "created_at": "2026-12-27T17:45:55.970722+00:00"
+    },
+    {
+      "title": "todays nfl games",
+      "category": "News",
+      "description": "Trending on Google Search in US (rank #5)",
+      "source": "google_trends",
+      "id": "274a6307-fb40-4414-8c09-fc9aaf26e1a3",
+      "viral_score": 68,
+      "confidence_score": 71,
+      "growth_velocity": "High",
+      "competition_level": "Very High",
+      "saturation_risk": "High",
+      "best_platform": "YouTube",
+      "thumbnail_text": "THIS IS BLOWING UP",
+      "hashtags": [
+        "#todays",
+        "#nfl",
+        "#games",
+        "#Viral",
+        "#Trending",
+        "#FYP",
+        "#YouTube",
+        "#ViralScope"
+      ],
+      "hook_ideas": [
+        "POV: todays nfl games changed everything",
+        "Nobody expected todays nfl games to explode",
+        "This todays nfl games trend is everywhere"
+      ],
+      "ai_analysis": "'todays nfl games' shows high growth on YouTube with viral score 68/99. Competition is very high and saturation risk is high. Act within 48–72 hours to capture peak algorithmic lift.",
+      "creator_insights": [
+        "Growth velocity is High — publish within 48h to ride the wave",
+        "Competition is Very High — differentiate with a unique POV or niche angle",
+        "Saturation risk is High — find a micro-niche sub-angle to avoid saturation",
         "Primary platform signal: YouTube — optimize format for that algorithm"
       ],
       "raw_signals": {
         "link": "https://trends.google.com/trending/rss?geo=US",
         "geo": "US",
         "google_rank": 5,
-        "traffic": "200+",
+        "traffic": "2000+",
         "signal_type": "search_spike",
         "velocity_hint": "high",
         "source_mentions": 1,
@@ -356,29 +356,29 @@
           "engagement_potential": 74.1,
           "growth_score": 76.3,
           "competition_score": 80.0,
-          "saturation_score": 60.0,
-          "creator_opportunity_score": 57.2,
+          "saturation_score": 72.0,
+          "creator_opportunity_score": 54.8,
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:13:41.150976+00:00"
+      "created_at": "2026-12-27T17:45:55.970730+00:00"
     },
     {
-      "title": "rupert grint",
+      "title": "buccaneers vs falcons",
       "category": "News",
       "description": "Trending on Google Search in US (rank #6)",
       "source": "google_trends",
-      "id": "df9118a9-04ae-4ffd-99bd-2b230e3e440b",
+      "id": "bd510bdb-20b3-4643-a4c3-fc9105bd906b",
       "viral_score": 68,
       "confidence_score": 71,
       "growth_velocity": "High",
       "competition_level": "Very High",
       "saturation_risk": "High",
       "best_platform": "YouTube",
-      "thumbnail_text": "RUPERT GRINT",
+      "thumbnail_text": "TREND ALERT",
       "hashtags": [
-        "#rupert",
-        "#grint",
+        "#buccaneers",
+        "#falcons",
         "#Viral",
         "#Trending",
         "#FYP",
@@ -386,11 +386,11 @@
         "#ViralScope"
       ],
       "hook_ideas": [
-        "Stop scrolling — rupert grint is the next viral wave",
-        "POV: rupert grint changed everything",
-        "Nobody expected rupert grint to explode"
+        "Why buccaneers falcons is blowing up right now",
+        "The buccaneers falcons trend creators don't want you to miss",
+        "Stop scrolling — buccaneers falcons is the next viral wave"
       ],
-      "ai_analysis": "'rupert grint' shows high growth on YouTube with viral score 68/99. Competition is very high and saturation risk is high. Act within 48–72 hours to capture peak algorithmic lift.",
+      "ai_analysis": "'buccaneers falcons' shows high growth on YouTube with viral score 68/99. Competition is very high and saturation risk is high. Act within 48–72 hours to capture peak algorithmic lift.",
       "creator_insights": [
         "Growth velocity is High — publish within 48h to ride the wave",
         "Competition is Very High — differentiate with a unique POV or niche angle",
@@ -401,7 +401,7 @@
         "link": "https://trends.google.com/trending/rss?geo=US",
         "geo": "US",
         "google_rank": 6,
-        "traffic": "200+",
+        "traffic": "20000+",
         "signal_type": "search_spike",
         "velocity_hint": "high",
         "source_mentions": 1,
@@ -423,14 +423,14 @@
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:13:41.150999+00:00"
+      "created_at": "2026-12-27T17:45:55.970738+00:00"
     },
     {
       "title": "Niche Language Learning",
       "category": "Education",
       "description": "Ultra-specific language tips (business Spanish, anime Japanese)",
       "source": "emerging_creator_topics",
-      "id": "f009e5b9-8cd6-477d-b3c3-f42fdc1786ba",
+      "id": "69817b9e-d6ce-4eab-bcd4-73c1d0ad6c71",
       "viral_score": 68,
       "confidence_score": 59,
       "growth_velocity": "Moderate",
@@ -481,14 +481,14 @@
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:14:09.462108+00:00"
+      "created_at": "2026-12-27T17:46:22.896167+00:00"
     },
     {
       "title": "Plant Parent Community",
       "category": "Lifestyle",
       "description": "Indoor gardening tips with community-driven content",
       "source": "emerging_creator_topics",
-      "id": "983664ae-64c2-4ad9-a094-dcd3fee8318f",
+      "id": "c68f5de2-69c1-456b-b7ef-23a595d20fe6",
       "viral_score": 68,
       "confidence_score": 59,
       "growth_velocity": "Moderate",
@@ -539,24 +539,24 @@
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:14:09.462158+00:00"
+      "created_at": "2026-12-27T17:46:22.896190+00:00"
     },
     {
-      "title": "cam spencer",
+      "title": "drew mestemaker",
       "category": "News",
       "description": "Trending on Google Search in US (rank #7)",
       "source": "google_trends",
-      "id": "90299b8d-7f42-4cd8-b536-0c04d1455c0e",
+      "id": "86277285-21aa-41a5-ade2-85af172f9838",
       "viral_score": 67,
       "confidence_score": 70,
       "growth_velocity": "High",
       "competition_level": "Very High",
       "saturation_risk": "Medium",
       "best_platform": "YouTube",
-      "thumbnail_text": "THIS IS BLOWING UP",
+      "thumbnail_text": "NEW VIRAL TREND",
       "hashtags": [
-        "#cam",
-        "#spencer",
+        "#drew",
+        "#mestemaker",
         "#Viral",
         "#Trending",
         "#FYP",
@@ -564,11 +564,11 @@
         "#ViralScope"
       ],
       "hook_ideas": [
-        "POV: cam spencer changed everything",
-        "Nobody expected cam spencer to explode",
-        "This cam spencer trend is everywhere"
+        "Nobody expected drew mestemaker to explode",
+        "This drew mestemaker trend is everywhere",
+        "I tried drew mestemaker for 7 days — here's what happened"
       ],
-      "ai_analysis": "'cam spencer' shows high growth on YouTube with viral score 67/99. Competition is very high and saturation risk is medium. Act within 48–72 hours to capture peak algorithmic lift.",
+      "ai_analysis": "'drew mestemaker' shows high growth on YouTube with viral score 67/99. Competition is very high and saturation risk is medium. Act within 48–72 hours to capture peak algorithmic lift.",
       "creator_insights": [
         "Growth velocity is High — publish within 48h to ride the wave",
         "Competition is Very High — differentiate with a unique POV or niche angle",
@@ -579,6 +579,68 @@
         "link": "https://trends.google.com/trending/rss?geo=US",
         "geo": "US",
         "google_rank": 7,
+        "traffic": "2000+",
+        "signal_type": "search_spike",
+        "velocity_hint": "high",
+        "source_mentions": 1,
+        "merged_sources": [
+          "google_trends"
+        ],
+        "scoring": {
+          "keyword_popularity": 87.5,
+          "trend_velocity": 99,
+          "reddit_engagement": 45.0,
+          "youtube_position": 45.0,
+          "google_trends_rank": 69,
+          "tiktok_hashtag": 48.0,
+          "engagement_potential": 73.4,
+          "growth_score": 74.7,
+          "competition_score": 80.0,
+          "saturation_score": 62.0,
+          "creator_opportunity_score": 56.1,
+          "cross_source_boost": 0.0
+        }
+      },
+      "created_at": "2026-12-27T17:45:55.970746+00:00"
+    },
+    {
+      "title": "tamyra mensah-stock",
+      "category": "Finance",
+      "description": "Trending on Google Search in US (rank #9)",
+      "source": "google_trends",
+      "id": "2890709f-bd17-42e6-a6c8-5662dca41693",
+      "viral_score": 67,
+      "confidence_score": 70,
+      "growth_velocity": "High",
+      "competition_level": "Medium",
+      "saturation_risk": "Medium",
+      "best_platform": "YouTube",
+      "thumbnail_text": "GOING VIRAL NOW",
+      "hashtags": [
+        "#tamyra",
+        "#mensahstock",
+        "#MoneyTok",
+        "#FinanceTips",
+        "#WealthBuilding",
+        "#YouTube",
+        "#ViralScope"
+      ],
+      "hook_ideas": [
+        "The tamyra mensah-stock trend creators don't want you to miss",
+        "Stop scrolling — tamyra mensah-stock is the next viral wave",
+        "POV: tamyra mensah-stock changed everything"
+      ],
+      "ai_analysis": "'tamyra mensah-stock' shows high growth on YouTube with viral score 67/99. Competition is medium and saturation risk is medium. Act within 48–72 hours to capture peak algorithmic lift.",
+      "creator_insights": [
+        "Growth velocity is High — publish within 48h to ride the wave",
+        "Competition is Medium — differentiate with a unique POV or niche angle",
+        "Saturation risk is Medium — find a micro-niche sub-angle to avoid saturation",
+        "Primary platform signal: YouTube — optimize format for that algorithm"
+      ],
+      "raw_signals": {
+        "link": "https://trends.google.com/trending/rss?geo=US",
+        "geo": "US",
+        "google_rank": 9,
         "traffic": "200+",
         "signal_type": "search_spike",
         "velocity_hint": "high",
@@ -587,39 +649,37 @@
           "google_trends"
         ],
         "scoring": {
-          "keyword_popularity": 83.5,
+          "keyword_popularity": 88.5,
           "trend_velocity": 99,
           "reddit_engagement": 45.0,
           "youtube_position": 45.0,
-          "google_trends_rank": 69,
+          "google_trends_rank": 61,
           "tiktok_hashtag": 48.0,
-          "engagement_potential": 72.4,
-          "growth_score": 74.7,
-          "competition_score": 80.0,
-          "saturation_score": 58.0,
-          "creator_opportunity_score": 56.6,
+          "engagement_potential": 73.6,
+          "growth_score": 73.1,
+          "competition_score": 62.0,
+          "saturation_score": 62.0,
+          "creator_opportunity_score": 59.2,
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:13:41.151021+00:00"
+      "created_at": "2026-12-27T17:45:55.970761+00:00"
     },
     {
-      "title": "cooper flagg stats",
+      "title": "cj carr",
       "category": "News",
       "description": "Trending on Google Search in US (rank #8)",
       "source": "google_trends",
-      "id": "fbc4f8d1-03f6-434a-b02e-88dc06ab0f5a",
-      "viral_score": 67,
+      "id": "4ef4d700-eb94-4a8b-a7b5-30b269238ae1",
+      "viral_score": 66,
       "confidence_score": 70,
       "growth_velocity": "High",
       "competition_level": "Very High",
       "saturation_risk": "Medium",
       "best_platform": "YouTube",
-      "thumbnail_text": "GOING VIRAL NOW",
+      "thumbnail_text": "YOU NEED TO SEE THIS",
       "hashtags": [
-        "#cooper",
-        "#flagg",
-        "#stats",
+        "#carr",
         "#Viral",
         "#Trending",
         "#FYP",
@@ -627,11 +687,11 @@
         "#ViralScope"
       ],
       "hook_ideas": [
-        "The cooper flagg stats trend creators don't want you to miss",
-        "Stop scrolling — cooper flagg stats is the next viral wave",
-        "POV: cooper flagg stats changed everything"
+        "I tried carr for 7 days — here's what happened",
+        "Why carr is blowing up right now",
+        "The carr trend creators don't want you to miss"
       ],
-      "ai_analysis": "'cooper flagg stats' shows high growth on YouTube with viral score 67/99. Competition is very high and saturation risk is medium. Act within 48–72 hours to capture peak algorithmic lift.",
+      "ai_analysis": "'carr' shows high growth on YouTube with viral score 66/99. Competition is very high and saturation risk is medium. Act within 48–72 hours to capture peak algorithmic lift.",
       "creator_insights": [
         "Growth velocity is High — publish within 48h to ride the wave",
         "Competition is Very High — differentiate with a unique POV or niche angle",
@@ -642,67 +702,6 @@
         "link": "https://trends.google.com/trending/rss?geo=US",
         "geo": "US",
         "google_rank": 8,
-        "traffic": "1000+",
-        "signal_type": "search_spike",
-        "velocity_hint": "high",
-        "source_mentions": 1,
-        "merged_sources": [
-          "google_trends"
-        ],
-        "scoring": {
-          "keyword_popularity": 90.0,
-          "trend_velocity": 99,
-          "reddit_engagement": 45.0,
-          "youtube_position": 45.0,
-          "google_trends_rank": 65,
-          "tiktok_hashtag": 48.0,
-          "engagement_potential": 74.0,
-          "growth_score": 73.9,
-          "competition_score": 80.0,
-          "saturation_score": 60.0,
-          "creator_opportunity_score": 56.4,
-          "cross_source_boost": 0.0
-        }
-      },
-      "created_at": "2026-12-27T04:13:41.151042+00:00"
-    },
-    {
-      "title": "ozempic",
-      "category": "News",
-      "description": "Trending on Google Search in US (rank #9)",
-      "source": "google_trends",
-      "id": "8f4486a2-e70c-46b0-baae-a31e49adc731",
-      "viral_score": 65,
-      "confidence_score": 69,
-      "growth_velocity": "High",
-      "competition_level": "Very High",
-      "saturation_risk": "Medium",
-      "best_platform": "YouTube",
-      "thumbnail_text": "THIS IS BLOWING UP",
-      "hashtags": [
-        "#ozempic",
-        "#Viral",
-        "#Trending",
-        "#FYP",
-        "#YouTube",
-        "#ViralScope"
-      ],
-      "hook_ideas": [
-        "POV: ozempic changed everything",
-        "Nobody expected ozempic to explode",
-        "This ozempic trend is everywhere"
-      ],
-      "ai_analysis": "'ozempic' shows high growth on YouTube with viral score 65/99. Competition is very high and saturation risk is medium. Act within 48–72 hours to capture peak algorithmic lift.",
-      "creator_insights": [
-        "Growth velocity is High — publish within 48h to ride the wave",
-        "Competition is Very High — differentiate with a unique POV or niche angle",
-        "Saturation risk is Medium — find a micro-niche sub-angle to avoid saturation",
-        "Primary platform signal: YouTube — optimize format for that algorithm"
-      ],
-      "raw_signals": {
-        "link": "https://trends.google.com/trending/rss?geo=US",
-        "geo": "US",
-        "google_rank": 9,
         "traffic": "500+",
         "signal_type": "search_spike",
         "velocity_hint": "high",
@@ -711,38 +710,102 @@
           "google_trends"
         ],
         "scoring": {
-          "keyword_popularity": 80.5,
+          "keyword_popularity": 82.0,
           "trend_velocity": 99,
           "reddit_engagement": 45.0,
           "youtube_position": 45.0,
-          "google_trends_rank": 61,
+          "google_trends_rank": 65,
           "tiktok_hashtag": 48.0,
-          "engagement_potential": 71.6,
-          "growth_score": 73.1,
+          "engagement_potential": 72.0,
+          "growth_score": 73.9,
           "competition_score": 80.0,
-          "saturation_score": 58.0,
+          "saturation_score": 60.0,
           "creator_opportunity_score": 55.9,
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:13:41.151059+00:00"
+      "created_at": "2026-12-27T17:45:55.970753+00:00"
     },
     {
-      "title": "cameron boozer",
+      "title": "Baaghi 4:Rona Sikha Diya 8K Video Song|Tiger Shroff,Harnaaz,Sanjay D,Sonam B|Parampara,Gourov,Farhan",
+      "category": "Short-Form",
+      "description": "YouTube viral signal — Short-Form creators (US), feed position #1",
+      "source": "youtube_trending",
+      "id": "3df26075-fb78-40ee-8104-3aa095f0ea99",
+      "viral_score": 66,
+      "confidence_score": 69,
+      "growth_velocity": "High",
+      "competition_level": "Medium",
+      "saturation_risk": "Medium",
+      "best_platform": "YouTube Shorts",
+      "thumbnail_text": "YOU NEED TO SEE THIS",
+      "hashtags": [
+        "#Baaghi",
+        "#4Rona",
+        "#Sikha",
+        "#Shorts",
+        "#Reels",
+        "#FYP",
+        "#Viral",
+        "#YouTubeShorts",
+        "#ViralScope"
+      ],
+      "hook_ideas": [
+        "I tried Baaghi 4Rona Sikha for 7 days — here's what happened",
+        "Why Baaghi 4Rona Sikha is blowing up right now",
+        "The Baaghi 4Rona Sikha trend creators don't want you to miss"
+      ],
+      "ai_analysis": "'Baaghi 4Rona Sikha' shows high growth on YouTube Shorts with viral score 66/99. Competition is medium and saturation risk is medium. Act within 48–72 hours to capture peak algorithmic lift.",
+      "creator_insights": [
+        "Growth velocity is High — publish within 48h to ride the wave",
+        "Competition is Medium — differentiate with a unique POV or niche angle",
+        "Saturation risk is Medium — find a micro-niche sub-angle to avoid saturation",
+        "Primary platform signal: YouTube Shorts — optimize format for that algorithm"
+      ],
+      "raw_signals": {
+        "channel_id": "UCq-Fj5jknLsUf-MWSy4_brA",
+        "region": "US",
+        "feed_position": 1,
+        "video_id": "HCH4WHvm3Es",
+        "signal_type": "video_trend",
+        "velocity_hint": "extreme",
+        "source_mentions": 1,
+        "merged_sources": [
+          "youtube_trending"
+        ],
+        "scoring": {
+          "keyword_popularity": 70.0,
+          "trend_velocity": 90,
+          "reddit_engagement": 45.0,
+          "youtube_position": 87,
+          "google_trends_rank": 48.0,
+          "tiktok_hashtag": 48.0,
+          "engagement_potential": 57.0,
+          "growth_score": 72.8,
+          "competition_score": 50.0,
+          "saturation_score": 49.0,
+          "creator_opportunity_score": 59.9,
+          "cross_source_boost": 0.0
+        }
+      },
+      "created_at": "2026-12-27T17:45:55.863646+00:00"
+    },
+    {
+      "title": "darren waller",
       "category": "News",
       "description": "Trending on Google Search in US (rank #10)",
       "source": "google_trends",
-      "id": "3dcdb99d-3fd0-4ba9-acd2-c747cb266800",
+      "id": "8783d43a-7484-452f-9d73-63c14ac957db",
       "viral_score": 65,
       "confidence_score": 69,
       "growth_velocity": "High",
       "competition_level": "Very High",
-      "saturation_risk": "Medium",
+      "saturation_risk": "High",
       "best_platform": "YouTube",
-      "thumbnail_text": "CAMERON BOOZER",
+      "thumbnail_text": "YOU NEED TO SEE THIS",
       "hashtags": [
-        "#cameron",
-        "#boozer",
+        "#darren",
+        "#waller",
         "#Viral",
         "#Trending",
         "#FYP",
@@ -750,15 +813,15 @@
         "#ViralScope"
       ],
       "hook_ideas": [
-        "Stop scrolling — cameron boozer is the next viral wave",
-        "POV: cameron boozer changed everything",
-        "Nobody expected cameron boozer to explode"
+        "I tried darren waller for 7 days — here's what happened",
+        "Why darren waller is blowing up right now",
+        "The darren waller trend creators don't want you to miss"
       ],
-      "ai_analysis": "'cameron boozer' shows high growth on YouTube with viral score 65/99. Competition is very high and saturation risk is medium. Act within 48–72 hours to capture peak algorithmic lift.",
+      "ai_analysis": "'darren waller' shows high growth on YouTube with viral score 65/99. Competition is very high and saturation risk is high. Act within 48–72 hours to capture peak algorithmic lift.",
       "creator_insights": [
         "Growth velocity is High — publish within 48h to ride the wave",
         "Competition is Very High — differentiate with a unique POV or niche angle",
-        "Saturation risk is Medium — find a micro-niche sub-angle to avoid saturation",
+        "Saturation risk is High — find a micro-niche sub-angle to avoid saturation",
         "Primary platform signal: YouTube — optimize format for that algorithm"
       ],
       "raw_signals": {
@@ -782,19 +845,83 @@
           "engagement_potential": 72.2,
           "growth_score": 72.3,
           "competition_score": 80.0,
-          "saturation_score": 63.0,
-          "creator_opportunity_score": 54.8,
+          "saturation_score": 65.0,
+          "creator_opportunity_score": 54.4,
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:13:41.151077+00:00"
+      "created_at": "2026-12-27T17:45:55.970768+00:00"
+    },
+    {
+      "title": "Akeli Laila 8K Video Song|Baaghi 4| Tiger S,Sonam B,Sanjay D| Payal,Aditya,Paradox|Sajid N,A. Harsha",
+      "category": "Short-Form",
+      "description": "YouTube viral signal — Short-Form creators (US), feed position #2",
+      "source": "youtube_trending",
+      "id": "c76d9cd0-b56c-4652-8fc0-b2a5fdd5a1cb",
+      "viral_score": 65,
+      "confidence_score": 68,
+      "growth_velocity": "Moderate",
+      "competition_level": "Medium",
+      "saturation_risk": "Medium",
+      "best_platform": "YouTube Shorts",
+      "thumbnail_text": "TREND ALERT",
+      "hashtags": [
+        "#Akeli",
+        "#Laila",
+        "#Video",
+        "#Shorts",
+        "#Reels",
+        "#FYP",
+        "#Viral",
+        "#YouTubeShorts",
+        "#ViralScope"
+      ],
+      "hook_ideas": [
+        "Why Akeli Laila Video is blowing up right now",
+        "The Akeli Laila Video trend creators don't want you to miss",
+        "Stop scrolling — Akeli Laila Video is the next viral wave"
+      ],
+      "ai_analysis": "'Akeli Laila Video' shows moderate growth on YouTube Shorts with viral score 65/99. Competition is medium and saturation risk is medium. Monitor momentum and test 2–3 content angles before scaling.",
+      "creator_insights": [
+        "Growth velocity is Moderate — publish within 48h to ride the wave",
+        "Competition is Medium — differentiate with a unique POV or niche angle",
+        "Saturation risk is Medium — find a micro-niche sub-angle to avoid saturation",
+        "Primary platform signal: YouTube Shorts — optimize format for that algorithm"
+      ],
+      "raw_signals": {
+        "channel_id": "UCq-Fj5jknLsUf-MWSy4_brA",
+        "region": "US",
+        "feed_position": 2,
+        "video_id": "VLQf5Q2H0q4",
+        "signal_type": "video_trend",
+        "velocity_hint": "high",
+        "source_mentions": 1,
+        "merged_sources": [
+          "youtube_trending"
+        ],
+        "scoring": {
+          "keyword_popularity": 70.0,
+          "trend_velocity": 84,
+          "reddit_engagement": 45.0,
+          "youtube_position": 79,
+          "google_trends_rank": 48.0,
+          "tiktok_hashtag": 48.0,
+          "engagement_potential": 57.0,
+          "growth_score": 68.9,
+          "competition_score": 50.0,
+          "saturation_score": 46.0,
+          "creator_opportunity_score": 59.1,
+          "cross_source_boost": 0.0
+        }
+      },
+      "created_at": "2026-12-27T17:45:55.863670+00:00"
     },
     {
       "title": "Retro Tech Restoration",
       "category": "Technology",
       "description": "Restoring vintage electronics with satisfying process videos",
       "source": "emerging_creator_topics",
-      "id": "c238bf73-ae23-4f31-8c6a-b635661a4b95",
+      "id": "a6a51542-bfe4-4337-9963-c70263d5d7a3",
       "viral_score": 65,
       "confidence_score": 58,
       "growth_velocity": "Moderate",
@@ -845,14 +972,77 @@
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:14:09.462122+00:00"
+      "created_at": "2026-12-27T17:46:22.896173+00:00"
+    },
+    {
+      "title": "KING: Wo Ladki - KING Version (Audio) | Shah Rukh Khan | Sachin-Jigar,Anu M,Javed A,Abhijeet,Rana M",
+      "category": "Short-Form",
+      "description": "YouTube viral signal — Short-Form creators (US), feed position #3",
+      "source": "youtube_trending",
+      "id": "9ee4ded0-230e-4a94-ac01-5bf5eb32cf54",
+      "viral_score": 64,
+      "confidence_score": 68,
+      "growth_velocity": "Moderate",
+      "competition_level": "Medium",
+      "saturation_risk": "Medium",
+      "best_platform": "YouTube Shorts",
+      "thumbnail_text": "NEW VIRAL TREND",
+      "hashtags": [
+        "#KING",
+        "#Ladki",
+        "#Shorts",
+        "#Reels",
+        "#FYP",
+        "#Viral",
+        "#YouTubeShorts",
+        "#ViralScope"
+      ],
+      "hook_ideas": [
+        "Nobody expected KING Ladki KING to explode",
+        "This KING Ladki KING trend is everywhere",
+        "I tried KING Ladki KING for 7 days — here's what happened"
+      ],
+      "ai_analysis": "'KING Ladki KING' shows moderate growth on YouTube Shorts with viral score 64/99. Competition is medium and saturation risk is medium. Monitor momentum and test 2–3 content angles before scaling.",
+      "creator_insights": [
+        "Growth velocity is Moderate — publish within 48h to ride the wave",
+        "Competition is Medium — differentiate with a unique POV or niche angle",
+        "Saturation risk is Medium — find a micro-niche sub-angle to avoid saturation",
+        "Primary platform signal: YouTube Shorts — optimize format for that algorithm"
+      ],
+      "raw_signals": {
+        "channel_id": "UCq-Fj5jknLsUf-MWSy4_brA",
+        "region": "US",
+        "feed_position": 3,
+        "video_id": "TS5YkkWquWE",
+        "signal_type": "video_trend",
+        "velocity_hint": "high",
+        "source_mentions": 1,
+        "merged_sources": [
+          "youtube_trending"
+        ],
+        "scoring": {
+          "keyword_popularity": 70.0,
+          "trend_velocity": 84,
+          "reddit_engagement": 45.0,
+          "youtube_position": 71,
+          "google_trends_rank": 48.0,
+          "tiktok_hashtag": 48.0,
+          "engagement_potential": 57.0,
+          "growth_score": 67.7,
+          "competition_score": 50.0,
+          "saturation_score": 46.0,
+          "creator_opportunity_score": 58.7,
+          "cross_source_boost": 0.0
+        }
+      },
+      "created_at": "2026-12-27T17:45:55.863682+00:00"
     },
     {
       "title": "Download TikTok - Make Your Day",
       "category": "Short-Form",
       "description": "TikTok hashtag trend: #Download TikTok - Make Your Day",
       "source": "tiktok_discovery",
-      "id": "cf60dc6b-46b1-416d-8e7d-0d3226bbbe69",
+      "id": "c2e99960-be3e-40d4-b0e2-e68c179e24e2",
       "viral_score": 64,
       "confidence_score": 59,
       "growth_velocity": "High",
@@ -904,14 +1094,14 @@
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:13:43.127360+00:00"
+      "created_at": "2026-12-27T17:45:57.846747+00:00"
     },
     {
       "title": "TikTok LIVE Creator Networks",
       "category": "Short-Form",
       "description": "TikTok hashtag trend: #TikTok LIVE Creator Networks",
       "source": "tiktok_discovery",
-      "id": "3802e85f-3a4a-40ad-aac8-a9df812bc87b",
+      "id": "f4a56aac-f77b-461c-bf9d-893bdd9dc31b",
       "viral_score": 64,
       "confidence_score": 59,
       "growth_velocity": "High",
@@ -963,14 +1153,78 @@
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:13:43.127466+00:00"
+      "created_at": "2026-12-27T17:45:57.846812+00:00"
+    },
+    {
+      "title": "Daddy Cool (KING Version)(Lyrical) |Shah Rukh Khan,Kareena|Sachin-Jigar,Arijit,Boney M,Shilpa,Kumaar",
+      "category": "Short-Form",
+      "description": "YouTube viral signal — Short-Form creators (US), feed position #4",
+      "source": "youtube_trending",
+      "id": "7dbc5dff-d524-46f8-a98e-ac8d9acafa81",
+      "viral_score": 63,
+      "confidence_score": 67,
+      "growth_velocity": "Moderate",
+      "competition_level": "Medium",
+      "saturation_risk": "Medium",
+      "best_platform": "YouTube Shorts",
+      "thumbnail_text": "TREND ALERT",
+      "hashtags": [
+        "#Daddy",
+        "#Cool",
+        "#KING",
+        "#Shorts",
+        "#Reels",
+        "#FYP",
+        "#Viral",
+        "#YouTubeShorts",
+        "#ViralScope"
+      ],
+      "hook_ideas": [
+        "Why Daddy Cool KING is blowing up right now",
+        "The Daddy Cool KING trend creators don't want you to miss",
+        "Stop scrolling — Daddy Cool KING is the next viral wave"
+      ],
+      "ai_analysis": "'Daddy Cool KING' shows moderate growth on YouTube Shorts with viral score 63/99. Competition is medium and saturation risk is medium. Monitor momentum and test 2–3 content angles before scaling.",
+      "creator_insights": [
+        "Growth velocity is Moderate — publish within 48h to ride the wave",
+        "Competition is Medium — differentiate with a unique POV or niche angle",
+        "Saturation risk is Medium — find a micro-niche sub-angle to avoid saturation",
+        "Primary platform signal: YouTube Shorts — optimize format for that algorithm"
+      ],
+      "raw_signals": {
+        "channel_id": "UCq-Fj5jknLsUf-MWSy4_brA",
+        "region": "US",
+        "feed_position": 4,
+        "video_id": "unrCOPsPP7E",
+        "signal_type": "video_trend",
+        "velocity_hint": "high",
+        "source_mentions": 1,
+        "merged_sources": [
+          "youtube_trending"
+        ],
+        "scoring": {
+          "keyword_popularity": 70.0,
+          "trend_velocity": 84,
+          "reddit_engagement": 45.0,
+          "youtube_position": 63,
+          "google_trends_rank": 48.0,
+          "tiktok_hashtag": 48.0,
+          "engagement_potential": 57.0,
+          "growth_score": 66.5,
+          "competition_score": 50.0,
+          "saturation_score": 48.0,
+          "creator_opportunity_score": 57.9,
+          "cross_source_boost": 0.0
+        }
+      },
+      "created_at": "2026-12-27T17:45:55.863693+00:00"
     },
     {
       "title": "TikTok for Good",
       "category": "Short-Form",
       "description": "TikTok hashtag trend: #TikTok for Good",
       "source": "tiktok_discovery",
-      "id": "53cbaeba-79c2-4093-88e3-f522019b2ccd",
+      "id": "895f7c73-555b-4837-beaa-46c8ad99e0ce",
       "viral_score": 63,
       "confidence_score": 58,
       "growth_velocity": "High",
@@ -1022,14 +1276,14 @@
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:13:43.127440+00:00"
+      "created_at": "2026-12-27T17:45:57.846798+00:00"
     },
     {
       "title": "Sell on TikTok Shop",
       "category": "Short-Form",
       "description": "TikTok hashtag trend: #Sell on TikTok Shop",
       "source": "tiktok_discovery",
-      "id": "4f90147f-4864-484c-abf7-d8db4ae62299",
+      "id": "f2b44587-8674-4740-b1b7-ed9b075cf419",
       "viral_score": 63,
       "confidence_score": 58,
       "growth_velocity": "High",
@@ -1081,14 +1335,14 @@
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:13:43.127457+00:00"
+      "created_at": "2026-12-27T17:45:57.846807+00:00"
     },
     {
       "title": "Solo Travel on Budget",
       "category": "Lifestyle",
       "description": "Affordable solo travel vlogs targeting Gen Z wanderlust",
       "source": "emerging_creator_topics",
-      "id": "72dc7e0f-cdcd-4af3-8423-01f6f737516f",
+      "id": "331248db-ab7b-4471-b39c-4c79aa5a0484",
       "viral_score": 63,
       "confidence_score": 57,
       "growth_velocity": "Moderate",
@@ -1139,14 +1393,14 @@
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:14:09.462146+00:00"
+      "created_at": "2026-12-27T17:46:22.896184+00:00"
     },
     {
       "title": "Vintage Fashion Hauls",
       "category": "Beauty",
       "description": "Thrift and vintage fashion with sustainability angle",
       "source": "emerging_creator_topics",
-      "id": "14d82c94-7448-492c-a09d-b585109fba91",
+      "id": "583532f2-b309-4cfd-b667-f03437f0fd13",
       "viral_score": 63,
       "confidence_score": 57,
       "growth_velocity": "Moderate",
@@ -1197,14 +1451,14 @@
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:14:09.462182+00:00"
+      "created_at": "2026-12-27T17:46:22.896199+00:00"
     },
     {
       "title": "Company",
       "category": "Short-Form",
       "description": "TikTok hashtag trend: #Company",
       "source": "tiktok_discovery",
-      "id": "1f7e5fa9-8b31-4b8b-9bc1-9b6201414322",
+      "id": "3d640043-be89-4900-9bc6-3bc0d38877f9",
       "viral_score": 62,
       "confidence_score": 58,
       "growth_velocity": "High",
@@ -1255,14 +1509,14 @@
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:13:43.127396+00:00"
+      "created_at": "2026-12-27T17:45:57.846773+00:00"
     },
     {
       "title": "Newsroom",
       "category": "Short-Form",
       "description": "TikTok hashtag trend: #Newsroom",
       "source": "tiktok_discovery",
-      "id": "62f6d92e-ff93-439a-a5c9-e56bbeba8b04",
+      "id": "bab01414-09dd-4f60-b32b-c907daea1ab4",
       "viral_score": 62,
       "confidence_score": 58,
       "growth_velocity": "High",
@@ -1313,14 +1567,14 @@
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:13:43.127406+00:00"
+      "created_at": "2026-12-27T17:45:57.846778+00:00"
     },
     {
       "title": "Careers",
       "category": "Short-Form",
       "description": "TikTok hashtag trend: #Careers",
       "source": "tiktok_discovery",
-      "id": "ed1093f2-0da8-4169-9b39-276d1ec34ed5",
+      "id": "71ae2c45-1eee-4ee1-a748-3bbb39fb794a",
       "viral_score": 62,
       "confidence_score": 58,
       "growth_velocity": "High",
@@ -1371,14 +1625,14 @@
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:13:43.127423+00:00"
+      "created_at": "2026-12-27T17:45:57.846788+00:00"
     },
     {
       "title": "Transparency",
       "category": "Short-Form",
       "description": "TikTok hashtag trend: #Transparency",
       "source": "tiktok_discovery",
-      "id": "6dbd8719-8727-4e02-b157-9a0ff084c0f2",
+      "id": "7d8592c7-d597-4eba-bf2b-52e4b8cf5f97",
       "viral_score": 62,
       "confidence_score": 58,
       "growth_velocity": "High",
@@ -1429,14 +1683,14 @@
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:13:43.127482+00:00"
+      "created_at": "2026-12-27T17:45:57.846820+00:00"
     },
     {
       "title": "TikTok Embeds",
       "category": "Short-Form",
       "description": "TikTok hashtag trend: #TikTok Embeds",
       "source": "tiktok_discovery",
-      "id": "7590acde-e7b4-4472-9fc5-f54b012b97e2",
+      "id": "dc939823-5e2f-4dec-ad66-c61e5391c639",
       "viral_score": 62,
       "confidence_score": 58,
       "growth_velocity": "High",
@@ -1487,14 +1741,77 @@
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:13:43.127491+00:00"
+      "created_at": "2026-12-27T17:45:57.846825+00:00"
+    },
+    {
+      "title": "What if we actually crack RSA-2048 encryption? How screwed would we really be?",
+      "category": "Education",
+      "description": "YouTube viral signal — Education creators (US), feed position #1",
+      "source": "youtube_trending",
+      "id": "fbef9514-0e0b-4981-9bed-7cc629bbce00",
+      "viral_score": 61,
+      "confidence_score": 66,
+      "growth_velocity": "High",
+      "competition_level": "Medium",
+      "saturation_risk": "Low",
+      "best_platform": "YouTube",
+      "thumbnail_text": "GOING VIRAL NOW",
+      "hashtags": [
+        "#What",
+        "#actually",
+        "#crack",
+        "#LearnOnTikTok",
+        "#EduTok",
+        "#HowTo",
+        "#YouTube",
+        "#ViralScope"
+      ],
+      "hook_ideas": [
+        "The What actually crack trend creators don't want you to miss",
+        "Stop scrolling — What actually crack is the next viral wave",
+        "POV: What actually crack changed everything"
+      ],
+      "ai_analysis": "'What actually crack' shows high growth on YouTube with viral score 61/99. Competition is medium and saturation risk is low. Act within 48–72 hours to capture peak algorithmic lift.",
+      "creator_insights": [
+        "Growth velocity is High — publish within 48h to ride the wave",
+        "Competition is Medium — differentiate with a unique POV or niche angle",
+        "Saturation risk is Low — move fast before the niche fills up",
+        "Primary platform signal: YouTube — optimize format for that algorithm"
+      ],
+      "raw_signals": {
+        "channel_id": "UC8butISFwT-Wl7EV0hUK0BQ",
+        "region": "US",
+        "feed_position": 1,
+        "video_id": "paUPGVfRgb4",
+        "signal_type": "video_trend",
+        "velocity_hint": "extreme",
+        "source_mentions": 1,
+        "merged_sources": [
+          "youtube_trending"
+        ],
+        "scoring": {
+          "keyword_popularity": 70.0,
+          "trend_velocity": 90,
+          "reddit_engagement": 45.0,
+          "youtube_position": 87,
+          "google_trends_rank": 48.0,
+          "tiktok_hashtag": 48.0,
+          "engagement_potential": 57.0,
+          "growth_score": 72.8,
+          "competition_score": 50.0,
+          "saturation_score": 41.0,
+          "creator_opportunity_score": 61.5,
+          "cross_source_boost": 0.0
+        }
+      },
+      "created_at": "2026-12-27T17:45:55.845469+00:00"
     },
     {
       "title": "Contact",
       "category": "Short-Form",
       "description": "TikTok hashtag trend: #Contact",
       "source": "tiktok_discovery",
-      "id": "f6a369ff-32e0-46cb-905a-9bd00092fdf4",
+      "id": "fb52d864-5ca4-45fb-9150-e3b2be7cd119",
       "viral_score": 61,
       "confidence_score": 57,
       "growth_velocity": "High",
@@ -1545,14 +1862,14 @@
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:13:43.127414+00:00"
+      "created_at": "2026-12-27T17:45:57.846784+00:00"
     },
     {
       "title": "Programs",
       "category": "Short-Form",
       "description": "TikTok hashtag trend: #Programs",
       "source": "tiktok_discovery",
-      "id": "0f0dcdec-c2a2-4670-b1a2-1c37103f1637",
+      "id": "bc5739f8-7991-4cf2-843e-8296887a631f",
       "viral_score": 61,
       "confidence_score": 57,
       "growth_velocity": "High",
@@ -1603,14 +1920,14 @@
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:13:43.127432+00:00"
+      "created_at": "2026-12-27T17:45:57.846793+00:00"
     },
     {
       "title": "Advertise",
       "category": "Short-Form",
       "description": "TikTok hashtag trend: #Advertise",
       "source": "tiktok_discovery",
-      "id": "f8d4139c-9ca4-4c36-8b0c-bec72dceb8be",
+      "id": "66004a19-796b-46e4-a442-5bc11ae86485",
       "viral_score": 61,
       "confidence_score": 57,
       "growth_velocity": "High",
@@ -1661,14 +1978,14 @@
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:13:43.127448+00:00"
+      "created_at": "2026-12-27T17:45:57.846802+00:00"
     },
     {
       "title": "Developers",
       "category": "Short-Form",
       "description": "TikTok hashtag trend: #Developers",
       "source": "tiktok_discovery",
-      "id": "4fc15d49-b9e5-417e-bdb5-77b465679ed5",
+      "id": "b57243bc-1d54-4437-b6ed-c11ff079958c",
       "viral_score": 61,
       "confidence_score": 57,
       "growth_velocity": "High",
@@ -1719,72 +2036,266 @@
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:13:43.127474+00:00"
+      "created_at": "2026-12-27T17:45:57.846816+00:00"
     },
     {
-      "title": "Support",
-      "category": "Short-Form",
-      "description": "TikTok hashtag trend: #Support",
-      "source": "tiktok_discovery",
-      "id": "9285ad19-b167-4160-98ca-c30176724a7c",
-      "viral_score": 61,
-      "confidence_score": 57,
+      "title": "OnePlus 16 Review But I Respect Your Time",
+      "category": "Technology",
+      "description": "YouTube viral signal — Technology creators (US), feed position #1",
+      "source": "youtube_trending",
+      "id": "b0288d9b-3de4-41fa-b0a7-9af2183868be",
+      "viral_score": 60,
+      "confidence_score": 66,
       "growth_velocity": "High",
       "competition_level": "Medium",
-      "saturation_risk": "Medium",
-      "best_platform": "TikTok",
+      "saturation_risk": "Low",
+      "best_platform": "YouTube",
       "thumbnail_text": "TREND ALERT",
       "hashtags": [
-        "#Support",
-        "#Shorts",
-        "#Reels",
-        "#FYP",
-        "#Viral",
-        "#TikTok",
+        "#OnePlus",
+        "#Review",
+        "#But",
+        "#TechTok",
+        "#Innovation",
+        "#TechTrend",
+        "#YouTube",
         "#ViralScope"
       ],
       "hook_ideas": [
-        "Why Support is blowing up right now",
-        "The Support trend creators don't want you to miss",
-        "Stop scrolling — Support is the next viral wave"
+        "Why OnePlus Review But is blowing up right now",
+        "The OnePlus Review But trend creators don't want you to miss",
+        "Stop scrolling — OnePlus Review But is the next viral wave"
       ],
-      "ai_analysis": "'Support' shows high growth on TikTok with viral score 61/99. Competition is medium and saturation risk is medium. Act within 48–72 hours to capture peak algorithmic lift.",
+      "ai_analysis": "'OnePlus Review But' shows high growth on YouTube with viral score 60/99. Competition is medium and saturation risk is low. Act within 48–72 hours to capture peak algorithmic lift.",
+      "creator_insights": [
+        "Growth velocity is High — publish within 48h to ride the wave",
+        "Competition is Medium — differentiate with a unique POV or niche angle",
+        "Saturation risk is Low — move fast before the niche fills up",
+        "Primary platform signal: YouTube — optimize format for that algorithm"
+      ],
+      "raw_signals": {
+        "channel_id": "UCBJycsmduvYEL83R_U4JriQ",
+        "region": "US",
+        "feed_position": 1,
+        "video_id": "UuPoIBXOttw",
+        "signal_type": "video_trend",
+        "velocity_hint": "extreme",
+        "source_mentions": 1,
+        "merged_sources": [
+          "youtube_trending"
+        ],
+        "scoring": {
+          "keyword_popularity": 70.0,
+          "trend_velocity": 90,
+          "reddit_engagement": 45.0,
+          "youtube_position": 87,
+          "google_trends_rank": 48.0,
+          "tiktok_hashtag": 48.0,
+          "engagement_potential": 57.0,
+          "growth_score": 72.8,
+          "competition_score": 50.0,
+          "saturation_score": 43.0,
+          "creator_opportunity_score": 61.1,
+          "cross_source_boost": 0.0
+        }
+      },
+      "created_at": "2026-12-27T17:45:55.793874+00:00"
+    },
+    {
+      "title": "Anthropic's best model now comes with a very long naughty list...",
+      "category": "Creator",
+      "description": "YouTube viral signal — Creator creators (US), feed position #1",
+      "source": "youtube_trending",
+      "id": "c106179c-daa4-4496-bc7f-75d62f47d09d",
+      "viral_score": 60,
+      "confidence_score": 66,
+      "growth_velocity": "High",
+      "competition_level": "Medium",
+      "saturation_risk": "Medium",
+      "best_platform": "YouTube",
+      "thumbnail_text": "ANTHROPICS BEST MODEL",
+      "hashtags": [
+        "#Anthropics",
+        "#best",
+        "#model",
+        "#ContentCreator",
+        "#CreatorEconomy",
+        "#GoViral",
+        "#YouTube",
+        "#ViralScope"
+      ],
+      "hook_ideas": [
+        "Stop scrolling — Anthropics best model is the next viral wave",
+        "POV: Anthropics best model changed everything",
+        "Nobody expected Anthropics best model to explode"
+      ],
+      "ai_analysis": "'Anthropics best model' shows high growth on YouTube with viral score 60/99. Competition is medium and saturation risk is medium. Act within 48–72 hours to capture peak algorithmic lift.",
       "creator_insights": [
         "Growth velocity is High — publish within 48h to ride the wave",
         "Competition is Medium — differentiate with a unique POV or niche angle",
         "Saturation risk is Medium — find a micro-niche sub-angle to avoid saturation",
-        "Primary platform signal: TikTok — optimize format for that algorithm"
+        "Primary platform signal: YouTube — optimize format for that algorithm"
       ],
       "raw_signals": {
-        "signal_type": "hashtag_trend",
-        "velocity_hint": "high",
+        "channel_id": "UCsBjURrPoezykLs9EqgamOA",
+        "region": "US",
+        "feed_position": 1,
+        "video_id": "aPqG5OIbiJo",
+        "signal_type": "video_trend",
+        "velocity_hint": "extreme",
         "source_mentions": 1,
         "merged_sources": [
-          "tiktok_discovery"
+          "youtube_trending"
         ],
         "scoring": {
-          "keyword_popularity": 54.0,
-          "trend_velocity": 94,
+          "keyword_popularity": 70.0,
+          "trend_velocity": 90,
           "reddit_engagement": 45.0,
-          "youtube_position": 45.0,
+          "youtube_position": 87,
           "google_trends_rank": 48.0,
-          "tiktok_hashtag": 82,
-          "engagement_potential": 53.0,
-          "growth_score": 75.1,
+          "tiktok_hashtag": 48.0,
+          "engagement_potential": 57.0,
+          "growth_score": 72.8,
           "competition_score": 50.0,
-          "saturation_score": 51.0,
-          "creator_opportunity_score": 59.3,
+          "saturation_score": 46.0,
+          "creator_opportunity_score": 60.5,
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:13:43.127505+00:00"
+      "created_at": "2026-12-27T17:45:55.879107+00:00"
+    },
+    {
+      "title": "Rock Paper Scissors Trapdoors",
+      "category": "Entertainment",
+      "description": "YouTube viral signal — Entertainment creators (US), feed position #1",
+      "source": "youtube_trending",
+      "id": "70522628-8260-4212-b418-b6a81f1d32cf",
+      "viral_score": 59,
+      "confidence_score": 65,
+      "growth_velocity": "High",
+      "competition_level": "High",
+      "saturation_risk": "Low",
+      "best_platform": "YouTube",
+      "thumbnail_text": "ROCK PAPER SCISSORS",
+      "hashtags": [
+        "#Rock",
+        "#Paper",
+        "#Scissors",
+        "#Entertainment",
+        "#ViralVideo",
+        "#Trending",
+        "#YouTube",
+        "#ViralScope"
+      ],
+      "hook_ideas": [
+        "Stop scrolling — Rock Paper Scissors is the next viral wave",
+        "POV: Rock Paper Scissors changed everything",
+        "Nobody expected Rock Paper Scissors to explode"
+      ],
+      "ai_analysis": "'Rock Paper Scissors' shows high growth on YouTube with viral score 59/99. Competition is high and saturation risk is low. Act within 48–72 hours to capture peak algorithmic lift.",
+      "creator_insights": [
+        "Growth velocity is High — publish within 48h to ride the wave",
+        "Competition is High — differentiate with a unique POV or niche angle",
+        "Saturation risk is Low — move fast before the niche fills up",
+        "Primary platform signal: YouTube — optimize format for that algorithm"
+      ],
+      "raw_signals": {
+        "channel_id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+        "region": "US",
+        "feed_position": 1,
+        "video_id": "Cpu37OcZkDs",
+        "signal_type": "video_trend",
+        "velocity_hint": "extreme",
+        "source_mentions": 1,
+        "merged_sources": [
+          "youtube_trending"
+        ],
+        "scoring": {
+          "keyword_popularity": 66.0,
+          "trend_velocity": 90,
+          "reddit_engagement": 45.0,
+          "youtube_position": 87,
+          "google_trends_rank": 48.0,
+          "tiktok_hashtag": 48.0,
+          "engagement_potential": 56.0,
+          "growth_score": 72.8,
+          "competition_score": 68.0,
+          "saturation_score": 43.0,
+          "creator_opportunity_score": 57.3,
+          "cross_source_boost": 0.0
+        }
+      },
+      "created_at": "2026-12-27T17:45:55.810435+00:00"
+    },
+    {
+      "title": "Build AI Agents From Scratch with JavaScript – Full Course",
+      "category": "Education",
+      "description": "YouTube viral signal — Education creators (US), feed position #2",
+      "source": "youtube_trending",
+      "id": "fd9b626d-c54f-4345-b611-13e54c11e96c",
+      "viral_score": 59,
+      "confidence_score": 65,
+      "growth_velocity": "Moderate",
+      "competition_level": "Medium",
+      "saturation_risk": "Medium",
+      "best_platform": "YouTube",
+      "thumbnail_text": "NEW VIRAL TREND",
+      "hashtags": [
+        "#Build",
+        "#Agents",
+        "#From",
+        "#LearnOnTikTok",
+        "#EduTok",
+        "#HowTo",
+        "#YouTube",
+        "#ViralScope"
+      ],
+      "hook_ideas": [
+        "Nobody expected Build Agents From to explode",
+        "This Build Agents From trend is everywhere",
+        "I tried Build Agents From for 7 days — here's what happened"
+      ],
+      "ai_analysis": "'Build Agents From' shows moderate growth on YouTube with viral score 59/99. Competition is medium and saturation risk is medium. Monitor momentum and test 2–3 content angles before scaling.",
+      "creator_insights": [
+        "Growth velocity is Moderate — publish within 48h to ride the wave",
+        "Competition is Medium — differentiate with a unique POV or niche angle",
+        "Saturation risk is Medium — find a micro-niche sub-angle to avoid saturation",
+        "Primary platform signal: YouTube — optimize format for that algorithm"
+      ],
+      "raw_signals": {
+        "channel_id": "UC8butISFwT-Wl7EV0hUK0BQ",
+        "region": "US",
+        "feed_position": 2,
+        "video_id": "mIIqpQvEkH8",
+        "signal_type": "video_trend",
+        "velocity_hint": "high",
+        "source_mentions": 1,
+        "merged_sources": [
+          "youtube_trending"
+        ],
+        "scoring": {
+          "keyword_popularity": 70.0,
+          "trend_velocity": 84,
+          "reddit_engagement": 45.0,
+          "youtube_position": 79,
+          "google_trends_rank": 48.0,
+          "tiktok_hashtag": 48.0,
+          "engagement_potential": 57.0,
+          "growth_score": 68.9,
+          "competition_score": 50.0,
+          "saturation_score": 46.0,
+          "creator_opportunity_score": 59.1,
+          "cross_source_boost": 0.0
+        }
+      },
+      "created_at": "2026-12-27T17:45:55.845485+00:00"
     },
     {
       "title": "Mini Documentary Stories",
       "category": "Education",
       "description": "60-second deep dives on fascinating topics",
       "source": "shorts_reels_niches",
-      "id": "079f4759-6baa-4788-a487-6da3238a13ca",
+      "id": "4eebbb47-c130-44e8-9310-a8ab8a376caa",
       "viral_score": 59,
       "confidence_score": 56,
       "growth_velocity": "Moderate",
@@ -1836,132 +2347,14 @@
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:14:06.013872+00:00"
-    },
-    {
-      "title": "New Law Makes It Easier for New Yorkers to Buy Pepper Spray",
-      "category": "Emerging",
-      "description": "Early-stage creator opportunity signal",
-      "source": "emerging_creator_topics",
-      "id": "32c9f8de-7c21-4401-9d60-1b261c22525e",
-      "viral_score": 59,
-      "confidence_score": 56,
-      "growth_velocity": "Moderate",
-      "competition_level": "Low",
-      "saturation_risk": "Very Low",
-      "best_platform": "Multi-Platform",
-      "thumbnail_text": "THIS IS BLOWING UP",
-      "hashtags": [
-        "#New",
-        "#Law",
-        "#Makes",
-        "#EmergingTrend",
-        "#EarlyMover",
-        "#NicheContent",
-        "#ContentCreator",
-        "#ViralScope"
-      ],
-      "hook_ideas": [
-        "POV: New Law Makes changed everything",
-        "Nobody expected New Law Makes to explode",
-        "This New Law Makes trend is everywhere"
-      ],
-      "ai_analysis": "'New Law Makes' shows moderate growth on Multi-Platform with viral score 59/99. Competition is low and saturation risk is very low. Monitor momentum and test 2–3 content angles before scaling.",
-      "creator_insights": [
-        "Growth velocity is Moderate — publish within 48h to ride the wave",
-        "Competition is Low — differentiate with a unique POV or niche angle",
-        "Saturation risk is Very Low — move fast before the niche fills up",
-        "Primary platform signal: Multi-Platform — optimize format for that algorithm"
-      ],
-      "raw_signals": {
-        "signal_type": "emerging_news",
-        "feed": "https://hnrss.org/newest?q=emerging+creator+OR+new+niche+OR+untapped",
-        "source_mentions": 1,
-        "merged_sources": [
-          "emerging_creator_topics"
-        ],
-        "scoring": {
-          "keyword_popularity": 70.0,
-          "trend_velocity": 86,
-          "reddit_engagement": 45.0,
-          "youtube_position": 45.0,
-          "google_trends_rank": 48.0,
-          "tiktok_hashtag": 48.0,
-          "engagement_potential": 57.0,
-          "growth_score": 64.7,
-          "competition_score": 28.0,
-          "saturation_score": 21.0,
-          "creator_opportunity_score": 67.1,
-          "cross_source_boost": 0.0
-        }
-      },
-      "created_at": "2026-12-27T04:14:09.097845+00:00"
-    },
-    {
-      "title": "Chu Bong-Foo, creator of the Cangjie input method, has died",
-      "category": "Emerging",
-      "description": "Early-stage creator opportunity signal",
-      "source": "emerging_creator_topics",
-      "id": "22a07fbe-a778-4a3b-8290-e905e4fdd987",
-      "viral_score": 59,
-      "confidence_score": 56,
-      "growth_velocity": "Moderate",
-      "competition_level": "Low",
-      "saturation_risk": "Very Low",
-      "best_platform": "Multi-Platform",
-      "thumbnail_text": "TREND ALERT",
-      "hashtags": [
-        "#Chu",
-        "#BongFoo",
-        "#creator",
-        "#EmergingTrend",
-        "#EarlyMover",
-        "#NicheContent",
-        "#ContentCreator",
-        "#ViralScope"
-      ],
-      "hook_ideas": [
-        "Why Chu Bong-Foo creator is blowing up right now",
-        "The Chu Bong-Foo creator trend creators don't want you to miss",
-        "Stop scrolling — Chu Bong-Foo creator is the next viral wave"
-      ],
-      "ai_analysis": "'Chu Bong-Foo creator' shows moderate growth on Multi-Platform with viral score 59/99. Competition is low and saturation risk is very low. Monitor momentum and test 2–3 content angles before scaling.",
-      "creator_insights": [
-        "Growth velocity is Moderate — publish within 48h to ride the wave",
-        "Competition is Low — differentiate with a unique POV or niche angle",
-        "Saturation risk is Very Low — move fast before the niche fills up",
-        "Primary platform signal: Multi-Platform — optimize format for that algorithm"
-      ],
-      "raw_signals": {
-        "signal_type": "emerging_news",
-        "feed": "https://hnrss.org/newest?q=faceless+channel+OR+passive+income+creator",
-        "source_mentions": 1,
-        "merged_sources": [
-          "emerging_creator_topics"
-        ],
-        "scoring": {
-          "keyword_popularity": 70.0,
-          "trend_velocity": 86,
-          "reddit_engagement": 45.0,
-          "youtube_position": 45.0,
-          "google_trends_rank": 48.0,
-          "tiktok_hashtag": 48.0,
-          "engagement_potential": 57.0,
-          "growth_score": 64.7,
-          "competition_score": 28.0,
-          "saturation_score": 23.0,
-          "creator_opportunity_score": 66.7,
-          "cross_source_boost": 0.0
-        }
-      },
-      "created_at": "2026-12-27T04:14:09.460707+00:00"
+      "created_at": "2026-12-27T17:46:02.537203+00:00"
     },
     {
       "title": "Faceless Finance Channels",
       "category": "Finance",
       "description": "Anonymous personal finance content with screen recordings",
       "source": "emerging_creator_topics",
-      "id": "40692a7a-3d0b-4227-97ab-6a7aed574080",
+      "id": "31041783-94c5-4d04-bbbf-e5382b8de754",
       "viral_score": 59,
       "confidence_score": 54,
       "growth_velocity": "Moderate",
@@ -2012,14 +2405,14 @@
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:14:09.462087+00:00"
+      "created_at": "2026-12-27T17:46:22.896147+00:00"
     },
     {
       "title": "Micro SaaS Building",
       "category": "Technology",
       "description": "Building tiny software products in public",
       "source": "emerging_creator_topics",
-      "id": "e974f607-0a01-4335-8c31-182eeb230185",
+      "id": "048a0d23-c947-4684-a129-b515e4c98b2c",
       "viral_score": 59,
       "confidence_score": 54,
       "growth_velocity": "Moderate",
@@ -2070,14 +2463,14 @@
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:14:09.462134+00:00"
+      "created_at": "2026-12-27T17:46:22.896179+00:00"
     },
     {
       "title": "ADHD Productivity Systems",
       "category": "Education",
       "description": "Neurodivergent-friendly productivity frameworks",
       "source": "emerging_creator_topics",
-      "id": "35d0b326-2dee-4847-85c9-0bdb4133b883",
+      "id": "f8c28217-0613-4dc7-ae21-aa2721bf2a35",
       "viral_score": 59,
       "confidence_score": 54,
       "growth_velocity": "Moderate",
@@ -2128,132 +2521,203 @@
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:14:09.462169+00:00"
+      "created_at": "2026-12-27T17:46:22.896194+00:00"
     },
     {
-      "title": "Ask HN: Are patent trolls benefiting from the new AI era?",
-      "category": "Emerging",
-      "description": "Early-stage creator opportunity signal",
-      "source": "emerging_creator_topics",
-      "id": "c37de2cc-f2b1-498a-97a4-f3f0987a381c",
+      "title": "Build iOS & Android Apps Using Parallel AI Agents",
+      "category": "Education",
+      "description": "YouTube viral signal — Education creators (US), feed position #3",
+      "source": "youtube_trending",
+      "id": "da7b7fdd-d2c6-49c1-9ef1-1dbb4ad696b3",
       "viral_score": 58,
-      "confidence_score": 56,
+      "confidence_score": 64,
       "growth_velocity": "Moderate",
-      "competition_level": "Low",
-      "saturation_risk": "Very Low",
-      "best_platform": "Multi-Platform",
-      "thumbnail_text": "YOU NEED TO SEE THIS",
-      "hashtags": [
-        "#Ask",
-        "#Are",
-        "#patent",
-        "#EmergingTrend",
-        "#EarlyMover",
-        "#NicheContent",
-        "#ContentCreator",
-        "#ViralScope"
-      ],
-      "hook_ideas": [
-        "I tried Ask Are patent for 7 days — here's what happened",
-        "Why Ask Are patent is blowing up right now",
-        "The Ask Are patent trend creators don't want you to miss"
-      ],
-      "ai_analysis": "'Ask Are patent' shows moderate growth on Multi-Platform with viral score 58/99. Competition is low and saturation risk is very low. Monitor momentum and test 2–3 content angles before scaling.",
-      "creator_insights": [
-        "Growth velocity is Moderate — publish within 48h to ride the wave",
-        "Competition is Low — differentiate with a unique POV or niche angle",
-        "Saturation risk is Very Low — move fast before the niche fills up",
-        "Primary platform signal: Multi-Platform — optimize format for that algorithm"
-      ],
-      "raw_signals": {
-        "signal_type": "emerging_news",
-        "feed": "https://hnrss.org/newest?q=emerging+creator+OR+new+niche+OR+untapped",
-        "source_mentions": 1,
-        "merged_sources": [
-          "emerging_creator_topics"
-        ],
-        "scoring": {
-          "keyword_popularity": 66.0,
-          "trend_velocity": 86,
-          "reddit_engagement": 45.0,
-          "youtube_position": 45.0,
-          "google_trends_rank": 48.0,
-          "tiktok_hashtag": 48.0,
-          "engagement_potential": 56.0,
-          "growth_score": 64.7,
-          "competition_score": 28.0,
-          "saturation_score": 19.0,
-          "creator_opportunity_score": 67.2,
-          "cross_source_boost": 0.0
-        }
-      },
-      "created_at": "2026-12-27T04:14:09.097812+00:00"
-    },
-    {
-      "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
-      "category": "Emerging",
-      "description": "Early-stage creator opportunity signal",
-      "source": "emerging_creator_topics",
-      "id": "9ca1fc20-b8fe-416f-bcd1-37fce0db6cfe",
-      "viral_score": 58,
-      "confidence_score": 56,
-      "growth_velocity": "Moderate",
-      "competition_level": "Low",
+      "competition_level": "Medium",
       "saturation_risk": "Low",
-      "best_platform": "Multi-Platform",
-      "thumbnail_text": "TREND ALERT",
+      "best_platform": "YouTube",
+      "thumbnail_text": "THIS IS BLOWING UP",
       "hashtags": [
-        "#New",
-        "#Find",
-        "#1968",
-        "#EmergingTrend",
-        "#EarlyMover",
-        "#NicheContent",
-        "#ContentCreator",
+        "#Build",
+        "#iOS",
+        "#Android",
+        "#LearnOnTikTok",
+        "#EduTok",
+        "#HowTo",
+        "#YouTube",
         "#ViralScope"
       ],
       "hook_ideas": [
-        "Why New Find 1968 is blowing up right now",
-        "The New Find 1968 trend creators don't want you to miss",
-        "Stop scrolling — New Find 1968 is the next viral wave"
+        "POV: Build iOS Android changed everything",
+        "Nobody expected Build iOS Android to explode",
+        "This Build iOS Android trend is everywhere"
       ],
-      "ai_analysis": "'New Find 1968' shows moderate growth on Multi-Platform with viral score 58/99. Competition is low and saturation risk is low. Monitor momentum and test 2–3 content angles before scaling.",
+      "ai_analysis": "'Build iOS Android' shows moderate growth on YouTube with viral score 58/99. Competition is medium and saturation risk is low. Monitor momentum and test 2–3 content angles before scaling.",
       "creator_insights": [
         "Growth velocity is Moderate — publish within 48h to ride the wave",
-        "Competition is Low — differentiate with a unique POV or niche angle",
+        "Competition is Medium — differentiate with a unique POV or niche angle",
         "Saturation risk is Low — move fast before the niche fills up",
-        "Primary platform signal: Multi-Platform — optimize format for that algorithm"
+        "Primary platform signal: YouTube — optimize format for that algorithm"
       ],
       "raw_signals": {
-        "signal_type": "emerging_news",
-        "feed": "https://hnrss.org/newest?q=emerging+creator+OR+new+niche+OR+untapped",
+        "channel_id": "UC8butISFwT-Wl7EV0hUK0BQ",
+        "region": "US",
+        "feed_position": 3,
+        "video_id": "DGDjlGCrHB0",
+        "signal_type": "video_trend",
+        "velocity_hint": "high",
         "source_mentions": 1,
         "merged_sources": [
-          "emerging_creator_topics"
+          "youtube_trending"
         ],
         "scoring": {
           "keyword_popularity": 70.0,
-          "trend_velocity": 86,
+          "trend_velocity": 84,
           "reddit_engagement": 45.0,
-          "youtube_position": 45.0,
+          "youtube_position": 71,
           "google_trends_rank": 48.0,
           "tiktok_hashtag": 48.0,
           "engagement_potential": 57.0,
-          "growth_score": 64.7,
-          "competition_score": 28.0,
-          "saturation_score": 29.0,
-          "creator_opportunity_score": 65.5,
+          "growth_score": 67.7,
+          "competition_score": 50.0,
+          "saturation_score": 41.0,
+          "creator_opportunity_score": 59.7,
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:14:09.097864+00:00"
+      "created_at": "2026-12-27T17:45:55.845495+00:00"
     },
     {
-      "title": "Interview with Ken Silverman, creator of Build (2024)",
+      "title": "Did Anthropic just kill Rust?",
+      "category": "Creator",
+      "description": "YouTube viral signal — Creator creators (US), feed position #2",
+      "source": "youtube_trending",
+      "id": "409c9ccc-4036-4791-96fb-85a1b11623cf",
+      "viral_score": 58,
+      "confidence_score": 64,
+      "growth_velocity": "Moderate",
+      "competition_level": "Medium",
+      "saturation_risk": "Low",
+      "best_platform": "YouTube",
+      "thumbnail_text": "TREND ALERT",
+      "hashtags": [
+        "#Did",
+        "#Anthropic",
+        "#just",
+        "#ContentCreator",
+        "#CreatorEconomy",
+        "#GoViral",
+        "#YouTube",
+        "#ViralScope"
+      ],
+      "hook_ideas": [
+        "Why Did Anthropic just is blowing up right now",
+        "The Did Anthropic just trend creators don't want you to miss",
+        "Stop scrolling — Did Anthropic just is the next viral wave"
+      ],
+      "ai_analysis": "'Did Anthropic just' shows moderate growth on YouTube with viral score 58/99. Competition is medium and saturation risk is low. Monitor momentum and test 2–3 content angles before scaling.",
+      "creator_insights": [
+        "Growth velocity is Moderate — publish within 48h to ride the wave",
+        "Competition is Medium — differentiate with a unique POV or niche angle",
+        "Saturation risk is Low — move fast before the niche fills up",
+        "Primary platform signal: YouTube — optimize format for that algorithm"
+      ],
+      "raw_signals": {
+        "channel_id": "UCsBjURrPoezykLs9EqgamOA",
+        "region": "US",
+        "feed_position": 2,
+        "video_id": "04MpTEsSTHE",
+        "signal_type": "video_trend",
+        "velocity_hint": "high",
+        "source_mentions": 1,
+        "merged_sources": [
+          "youtube_trending"
+        ],
+        "scoring": {
+          "keyword_popularity": 66.0,
+          "trend_velocity": 84,
+          "reddit_engagement": 45.0,
+          "youtube_position": 79,
+          "google_trends_rank": 48.0,
+          "tiktok_hashtag": 48.0,
+          "engagement_potential": 56.0,
+          "growth_score": 68.9,
+          "competition_score": 50.0,
+          "saturation_score": 38.0,
+          "creator_opportunity_score": 60.5,
+          "cross_source_boost": 0.0
+        }
+      },
+      "created_at": "2026-12-27T17:45:55.879123+00:00"
+    },
+    {
+      "title": "Computers have 11 years left to learn how to count...",
+      "category": "Creator",
+      "description": "YouTube viral signal — Creator creators (US), feed position #3",
+      "source": "youtube_trending",
+      "id": "d955ff56-3283-48c6-b85c-1652ed60f1b1",
+      "viral_score": 58,
+      "confidence_score": 64,
+      "growth_velocity": "Moderate",
+      "competition_level": "Medium",
+      "saturation_risk": "Low",
+      "best_platform": "YouTube",
+      "thumbnail_text": "GOING VIRAL NOW",
+      "hashtags": [
+        "#Computers",
+        "#have",
+        "#years",
+        "#ContentCreator",
+        "#CreatorEconomy",
+        "#GoViral",
+        "#YouTube",
+        "#ViralScope"
+      ],
+      "hook_ideas": [
+        "The Computers have years trend creators don't want you to miss",
+        "Stop scrolling — Computers have years is the next viral wave",
+        "POV: Computers have years changed everything"
+      ],
+      "ai_analysis": "'Computers have years' shows moderate growth on YouTube with viral score 58/99. Competition is medium and saturation risk is low. Monitor momentum and test 2–3 content angles before scaling.",
+      "creator_insights": [
+        "Growth velocity is Moderate — publish within 48h to ride the wave",
+        "Competition is Medium — differentiate with a unique POV or niche angle",
+        "Saturation risk is Low — move fast before the niche fills up",
+        "Primary platform signal: YouTube — optimize format for that algorithm"
+      ],
+      "raw_signals": {
+        "channel_id": "UCsBjURrPoezykLs9EqgamOA",
+        "region": "US",
+        "feed_position": 3,
+        "video_id": "I0wufgGa6VI",
+        "signal_type": "video_trend",
+        "velocity_hint": "high",
+        "source_mentions": 1,
+        "merged_sources": [
+          "youtube_trending"
+        ],
+        "scoring": {
+          "keyword_popularity": 70.0,
+          "trend_velocity": 84,
+          "reddit_engagement": 45.0,
+          "youtube_position": 71,
+          "google_trends_rank": 48.0,
+          "tiktok_hashtag": 48.0,
+          "engagement_potential": 57.0,
+          "growth_score": 67.7,
+          "competition_score": 50.0,
+          "saturation_score": 37.0,
+          "creator_opportunity_score": 60.5,
+          "cross_source_boost": 0.0
+        }
+      },
+      "created_at": "2026-12-27T17:45:55.879133+00:00"
+    },
+    {
+      "title": "The last cheap new car in America is about to be sold",
       "category": "Emerging",
       "description": "Early-stage creator opportunity signal",
       "source": "emerging_creator_topics",
-      "id": "b74ff1ee-7176-4fa1-bfbd-3423d4e75a6d",
+      "id": "d57a341f-26f7-4b0b-b523-735612ec6610",
       "viral_score": 58,
       "confidence_score": 56,
       "growth_velocity": "Moderate",
@@ -2262,9 +2726,9 @@
       "best_platform": "Multi-Platform",
       "thumbnail_text": "NEW VIRAL TREND",
       "hashtags": [
-        "#Interview",
-        "#with",
-        "#Ken",
+        "#The",
+        "#last",
+        "#cheap",
         "#EmergingTrend",
         "#EarlyMover",
         "#NicheContent",
@@ -2272,11 +2736,11 @@
         "#ViralScope"
       ],
       "hook_ideas": [
-        "Nobody expected Interview with Ken to explode",
-        "This Interview with Ken trend is everywhere",
-        "I tried Interview with Ken for 7 days — here's what happened"
+        "Nobody expected The last cheap to explode",
+        "This The last cheap trend is everywhere",
+        "I tried The last cheap for 7 days — here's what happened"
       ],
-      "ai_analysis": "'Interview with Ken' shows moderate growth on Multi-Platform with viral score 58/99. Competition is low and saturation risk is low. Monitor momentum and test 2–3 content angles before scaling.",
+      "ai_analysis": "'The last cheap' shows moderate growth on Multi-Platform with viral score 58/99. Competition is low and saturation risk is low. Monitor momentum and test 2–3 content angles before scaling.",
       "creator_insights": [
         "Growth velocity is Moderate — publish within 48h to ride the wave",
         "Competition is Low — differentiate with a unique POV or niche angle",
@@ -2285,7 +2749,7 @@
       ],
       "raw_signals": {
         "signal_type": "emerging_news",
-        "feed": "https://hnrss.org/newest?q=faceless+channel+OR+passive+income+creator",
+        "feed": "https://hnrss.org/newest?q=emerging+creator+OR+new+niche+OR+untapped",
         "source_mentions": 1,
         "merged_sources": [
           "emerging_creator_topics"
@@ -2300,19 +2764,333 @@
           "engagement_potential": 57.0,
           "growth_score": 64.7,
           "competition_score": 28.0,
-          "saturation_score": 31.0,
-          "creator_opportunity_score": 65.1,
+          "saturation_score": 26.0,
+          "creator_opportunity_score": 66.1,
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:14:09.460679+00:00"
+      "created_at": "2026-12-27T17:46:18.273461+00:00"
+    },
+    {
+      "title": "Santa IS Real",
+      "category": "Technology",
+      "description": "YouTube viral signal — Technology creators (US), feed position #2",
+      "source": "youtube_trending",
+      "id": "9b907c0d-22c6-4ece-8c45-29cf60e3781e",
+      "viral_score": 57,
+      "confidence_score": 64,
+      "growth_velocity": "Moderate",
+      "competition_level": "Medium",
+      "saturation_risk": "Low",
+      "best_platform": "YouTube",
+      "thumbnail_text": "TREND ALERT",
+      "hashtags": [
+        "#Santa",
+        "#Real",
+        "#TechTok",
+        "#Innovation",
+        "#TechTrend",
+        "#YouTube",
+        "#ViralScope"
+      ],
+      "hook_ideas": [
+        "Why Santa Real is blowing up right now",
+        "The Santa Real trend creators don't want you to miss",
+        "Stop scrolling — Santa Real is the next viral wave"
+      ],
+      "ai_analysis": "'Santa Real' shows moderate growth on YouTube with viral score 57/99. Competition is medium and saturation risk is low. Monitor momentum and test 2–3 content angles before scaling.",
+      "creator_insights": [
+        "Growth velocity is Moderate — publish within 48h to ride the wave",
+        "Competition is Medium — differentiate with a unique POV or niche angle",
+        "Saturation risk is Low — move fast before the niche fills up",
+        "Primary platform signal: YouTube — optimize format for that algorithm"
+      ],
+      "raw_signals": {
+        "channel_id": "UCBJycsmduvYEL83R_U4JriQ",
+        "region": "US",
+        "feed_position": 2,
+        "video_id": "_9Jn2j6tcO0",
+        "signal_type": "video_trend",
+        "velocity_hint": "high",
+        "source_mentions": 1,
+        "merged_sources": [
+          "youtube_trending"
+        ],
+        "scoring": {
+          "keyword_popularity": 58.0,
+          "trend_velocity": 84,
+          "reddit_engagement": 45.0,
+          "youtube_position": 79,
+          "google_trends_rank": 48.0,
+          "tiktok_hashtag": 48.0,
+          "engagement_potential": 54.0,
+          "growth_score": 68.9,
+          "competition_score": 50.0,
+          "saturation_score": 40.0,
+          "creator_opportunity_score": 59.6,
+          "cross_source_boost": 0.0
+        }
+      },
+      "created_at": "2026-12-27T17:45:55.793901+00:00"
+    },
+    {
+      "title": "It's gone too far..",
+      "category": "Gaming",
+      "description": "YouTube viral signal — Gaming creators (US), feed position #1",
+      "source": "youtube_trending",
+      "id": "83d58825-db1f-4b4b-a156-28d5509df35c",
+      "viral_score": 57,
+      "confidence_score": 64,
+      "growth_velocity": "High",
+      "competition_level": "High",
+      "saturation_risk": "Low",
+      "best_platform": "YouTube",
+      "thumbnail_text": "YOU NEED TO SEE THIS",
+      "hashtags": [
+        "#Its",
+        "#gone",
+        "#too",
+        "#Gaming",
+        "#Gamer",
+        "#Gameplay",
+        "#YouTube",
+        "#ViralScope"
+      ],
+      "hook_ideas": [
+        "I tried Its gone too for 7 days — here's what happened",
+        "Why Its gone too is blowing up right now",
+        "The Its gone too trend creators don't want you to miss"
+      ],
+      "ai_analysis": "'Its gone too' shows high growth on YouTube with viral score 57/99. Competition is high and saturation risk is low. Act within 48–72 hours to capture peak algorithmic lift.",
+      "creator_insights": [
+        "Growth velocity is High — publish within 48h to ride the wave",
+        "Competition is High — differentiate with a unique POV or niche angle",
+        "Saturation risk is Low — move fast before the niche fills up",
+        "Primary platform signal: YouTube — optimize format for that algorithm"
+      ],
+      "raw_signals": {
+        "channel_id": "UC-lHJZR3Gqxm24_Vd_AJ5Yw",
+        "region": "US",
+        "feed_position": 1,
+        "video_id": "RfKvqLcT1Lg",
+        "signal_type": "video_trend",
+        "velocity_hint": "extreme",
+        "source_mentions": 1,
+        "merged_sources": [
+          "youtube_trending"
+        ],
+        "scoring": {
+          "keyword_popularity": 54.0,
+          "trend_velocity": 90,
+          "reddit_engagement": 45.0,
+          "youtube_position": 87,
+          "google_trends_rank": 48.0,
+          "tiktok_hashtag": 48.0,
+          "engagement_potential": 53.0,
+          "growth_score": 72.8,
+          "competition_score": 68.0,
+          "saturation_score": 42.0,
+          "creator_opportunity_score": 56.7,
+          "cross_source_boost": 0.0
+        }
+      },
+      "created_at": "2026-12-27T17:45:55.825527+00:00"
+    },
+    {
+      "title": "So I got access to human brain cells...",
+      "category": "Gaming",
+      "description": "YouTube viral signal — Gaming creators (US), feed position #2",
+      "source": "youtube_trending",
+      "id": "2e8f8f40-9cf8-4620-ad6d-ae60dae60307",
+      "viral_score": 57,
+      "confidence_score": 64,
+      "growth_velocity": "Moderate",
+      "competition_level": "High",
+      "saturation_risk": "Low",
+      "best_platform": "YouTube",
+      "thumbnail_text": "THIS IS BLOWING UP",
+      "hashtags": [
+        "#got",
+        "#access",
+        "#human",
+        "#Gaming",
+        "#Gamer",
+        "#Gameplay",
+        "#YouTube",
+        "#ViralScope"
+      ],
+      "hook_ideas": [
+        "POV: got access human changed everything",
+        "Nobody expected got access human to explode",
+        "This got access human trend is everywhere"
+      ],
+      "ai_analysis": "'got access human' shows moderate growth on YouTube with viral score 57/99. Competition is high and saturation risk is low. Monitor momentum and test 2–3 content angles before scaling.",
+      "creator_insights": [
+        "Growth velocity is Moderate — publish within 48h to ride the wave",
+        "Competition is High — differentiate with a unique POV or niche angle",
+        "Saturation risk is Low — move fast before the niche fills up",
+        "Primary platform signal: YouTube — optimize format for that algorithm"
+      ],
+      "raw_signals": {
+        "channel_id": "UC-lHJZR3Gqxm24_Vd_AJ5Yw",
+        "region": "US",
+        "feed_position": 2,
+        "video_id": "1BWgpPdk75I",
+        "signal_type": "video_trend",
+        "velocity_hint": "high",
+        "source_mentions": 1,
+        "merged_sources": [
+          "youtube_trending"
+        ],
+        "scoring": {
+          "keyword_popularity": 66.0,
+          "trend_velocity": 84,
+          "reddit_engagement": 45.0,
+          "youtube_position": 79,
+          "google_trends_rank": 48.0,
+          "tiktok_hashtag": 48.0,
+          "engagement_potential": 56.0,
+          "growth_score": 68.9,
+          "competition_score": 68.0,
+          "saturation_score": 43.0,
+          "creator_opportunity_score": 55.9,
+          "cross_source_boost": 0.0
+        }
+      },
+      "created_at": "2026-12-27T17:45:55.825544+00:00"
+    },
+    {
+      "title": "AI Agents for Beginners – From Architecture to a Working Sales & Lead Enrichment Agent",
+      "category": "Education",
+      "description": "YouTube viral signal — Education creators (US), feed position #4",
+      "source": "youtube_trending",
+      "id": "e60233e8-6d9e-421b-bae5-0def496219f6",
+      "viral_score": 57,
+      "confidence_score": 64,
+      "growth_velocity": "Moderate",
+      "competition_level": "Medium",
+      "saturation_risk": "Medium",
+      "best_platform": "YouTube",
+      "thumbnail_text": "NEW VIRAL TREND",
+      "hashtags": [
+        "#Agents",
+        "#for",
+        "#Beginners",
+        "#LearnOnTikTok",
+        "#EduTok",
+        "#HowTo",
+        "#YouTube",
+        "#ViralScope"
+      ],
+      "hook_ideas": [
+        "Nobody expected Agents for Beginners to explode",
+        "This Agents for Beginners trend is everywhere",
+        "I tried Agents for Beginners for 7 days — here's what happened"
+      ],
+      "ai_analysis": "'Agents for Beginners' shows moderate growth on YouTube with viral score 57/99. Competition is medium and saturation risk is medium. Monitor momentum and test 2–3 content angles before scaling.",
+      "creator_insights": [
+        "Growth velocity is Moderate — publish within 48h to ride the wave",
+        "Competition is Medium — differentiate with a unique POV or niche angle",
+        "Saturation risk is Medium — find a micro-niche sub-angle to avoid saturation",
+        "Primary platform signal: YouTube — optimize format for that algorithm"
+      ],
+      "raw_signals": {
+        "channel_id": "UC8butISFwT-Wl7EV0hUK0BQ",
+        "region": "US",
+        "feed_position": 4,
+        "video_id": "5tigibIvyFo",
+        "signal_type": "video_trend",
+        "velocity_hint": "high",
+        "source_mentions": 1,
+        "merged_sources": [
+          "youtube_trending"
+        ],
+        "scoring": {
+          "keyword_popularity": 70.0,
+          "trend_velocity": 84,
+          "reddit_engagement": 45.0,
+          "youtube_position": 63,
+          "google_trends_rank": 48.0,
+          "tiktok_hashtag": 48.0,
+          "engagement_potential": 57.0,
+          "growth_score": 66.5,
+          "competition_score": 50.0,
+          "saturation_score": 45.0,
+          "creator_opportunity_score": 58.5,
+          "cross_source_boost": 0.0
+        }
+      },
+      "created_at": "2026-12-27T17:45:55.845504+00:00"
+    },
+    {
+      "title": "Jensen's worst month just got even worse...",
+      "category": "Creator",
+      "description": "YouTube viral signal — Creator creators (US), feed position #4",
+      "source": "youtube_trending",
+      "id": "2c875055-ce41-4930-bb10-59ce1ae1b285",
+      "viral_score": 57,
+      "confidence_score": 64,
+      "growth_velocity": "Moderate",
+      "competition_level": "Medium",
+      "saturation_risk": "Low",
+      "best_platform": "YouTube",
+      "thumbnail_text": "TREND ALERT",
+      "hashtags": [
+        "#Jensens",
+        "#worst",
+        "#month",
+        "#ContentCreator",
+        "#CreatorEconomy",
+        "#GoViral",
+        "#YouTube",
+        "#ViralScope"
+      ],
+      "hook_ideas": [
+        "Why Jensens worst month is blowing up right now",
+        "The Jensens worst month trend creators don't want you to miss",
+        "Stop scrolling — Jensens worst month is the next viral wave"
+      ],
+      "ai_analysis": "'Jensens worst month' shows moderate growth on YouTube with viral score 57/99. Competition is medium and saturation risk is low. Monitor momentum and test 2–3 content angles before scaling.",
+      "creator_insights": [
+        "Growth velocity is Moderate — publish within 48h to ride the wave",
+        "Competition is Medium — differentiate with a unique POV or niche angle",
+        "Saturation risk is Low — move fast before the niche fills up",
+        "Primary platform signal: YouTube — optimize format for that algorithm"
+      ],
+      "raw_signals": {
+        "channel_id": "UCsBjURrPoezykLs9EqgamOA",
+        "region": "US",
+        "feed_position": 4,
+        "video_id": "gDui2Yjezmo",
+        "signal_type": "video_trend",
+        "velocity_hint": "high",
+        "source_mentions": 1,
+        "merged_sources": [
+          "youtube_trending"
+        ],
+        "scoring": {
+          "keyword_popularity": 70.0,
+          "trend_velocity": 84,
+          "reddit_engagement": 45.0,
+          "youtube_position": 63,
+          "google_trends_rank": 48.0,
+          "tiktok_hashtag": 48.0,
+          "engagement_potential": 57.0,
+          "growth_score": 66.5,
+          "competition_score": 50.0,
+          "saturation_score": 43.0,
+          "creator_opportunity_score": 58.9,
+          "cross_source_boost": 0.0
+        }
+      },
+      "created_at": "2026-12-27T17:45:55.879141+00:00"
     },
     {
       "title": "Street Interview Reactions",
       "category": "Entertainment",
       "description": "Spontaneous public interviews driving comment sections",
       "source": "shorts_reels_niches",
-      "id": "967fcb2c-002c-4af8-8edc-ea206df2e75e",
+      "id": "3cc8edf2-14d7-4ac5-bfeb-63eef5bfe74c",
       "viral_score": 57,
       "confidence_score": 54,
       "growth_velocity": "Moderate",
@@ -2364,24 +3142,340 @@
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:14:06.013822+00:00"
+      "created_at": "2026-12-27T17:46:02.537182+00:00"
     },
     {
-      "title": "Group Income 2.9",
+      "title": "I'm Sorry for Starting This",
+      "category": "Technology",
+      "description": "YouTube viral signal — Technology creators (US), feed position #3",
+      "source": "youtube_trending",
+      "id": "aed83f29-b29b-42ef-83e5-eb5978f539a7",
+      "viral_score": 56,
+      "confidence_score": 63,
+      "growth_velocity": "Moderate",
+      "competition_level": "Medium",
+      "saturation_risk": "Medium",
+      "best_platform": "YouTube",
+      "thumbnail_text": "GOING VIRAL NOW",
+      "hashtags": [
+        "#Sorry",
+        "#for",
+        "#Starting",
+        "#TechTok",
+        "#Innovation",
+        "#TechTrend",
+        "#YouTube",
+        "#ViralScope"
+      ],
+      "hook_ideas": [
+        "The Sorry for Starting trend creators don't want you to miss",
+        "Stop scrolling — Sorry for Starting is the next viral wave",
+        "POV: Sorry for Starting changed everything"
+      ],
+      "ai_analysis": "'Sorry for Starting' shows moderate growth on YouTube with viral score 56/99. Competition is medium and saturation risk is medium. Monitor momentum and test 2–3 content angles before scaling.",
+      "creator_insights": [
+        "Growth velocity is Moderate — publish within 48h to ride the wave",
+        "Competition is Medium — differentiate with a unique POV or niche angle",
+        "Saturation risk is Medium — find a micro-niche sub-angle to avoid saturation",
+        "Primary platform signal: YouTube — optimize format for that algorithm"
+      ],
+      "raw_signals": {
+        "channel_id": "UCBJycsmduvYEL83R_U4JriQ",
+        "region": "US",
+        "feed_position": 3,
+        "video_id": "565uU9YEP18",
+        "signal_type": "video_trend",
+        "velocity_hint": "high",
+        "source_mentions": 1,
+        "merged_sources": [
+          "youtube_trending"
+        ],
+        "scoring": {
+          "keyword_popularity": 62.0,
+          "trend_velocity": 84,
+          "reddit_engagement": 45.0,
+          "youtube_position": 71,
+          "google_trends_rank": 48.0,
+          "tiktok_hashtag": 48.0,
+          "engagement_potential": 55.0,
+          "growth_score": 67.7,
+          "competition_score": 50.0,
+          "saturation_score": 46.0,
+          "creator_opportunity_score": 58.2,
+          "cross_source_boost": 0.0
+        }
+      },
+      "created_at": "2026-12-27T17:45:55.793916+00:00"
+    },
+    {
+      "title": "Smartphone Awards 2026!",
+      "category": "Technology",
+      "description": "YouTube viral signal — Technology creators (US), feed position #4",
+      "source": "youtube_trending",
+      "id": "58451803-4a5c-4e3d-82ec-5747c286af09",
+      "viral_score": 56,
+      "confidence_score": 63,
+      "growth_velocity": "Moderate",
+      "competition_level": "Medium",
+      "saturation_risk": "Medium",
+      "best_platform": "YouTube",
+      "thumbnail_text": "YOU NEED TO SEE THIS",
+      "hashtags": [
+        "#Smartphone",
+        "#Awards",
+        "#2026",
+        "#TechTok",
+        "#Innovation",
+        "#TechTrend",
+        "#YouTube",
+        "#ViralScope"
+      ],
+      "hook_ideas": [
+        "I tried Smartphone Awards 2026 for 7 days — here's what happened",
+        "Why Smartphone Awards 2026 is blowing up right now",
+        "The Smartphone Awards 2026 trend creators don't want you to miss"
+      ],
+      "ai_analysis": "'Smartphone Awards 2026' shows moderate growth on YouTube with viral score 56/99. Competition is medium and saturation risk is medium. Monitor momentum and test 2–3 content angles before scaling.",
+      "creator_insights": [
+        "Growth velocity is Moderate — publish within 48h to ride the wave",
+        "Competition is Medium — differentiate with a unique POV or niche angle",
+        "Saturation risk is Medium — find a micro-niche sub-angle to avoid saturation",
+        "Primary platform signal: YouTube — optimize format for that algorithm"
+      ],
+      "raw_signals": {
+        "channel_id": "UCBJycsmduvYEL83R_U4JriQ",
+        "region": "US",
+        "feed_position": 4,
+        "video_id": "FKPw0JcmFrE",
+        "signal_type": "video_trend",
+        "velocity_hint": "high",
+        "source_mentions": 1,
+        "merged_sources": [
+          "youtube_trending"
+        ],
+        "scoring": {
+          "keyword_popularity": 62.0,
+          "trend_velocity": 84,
+          "reddit_engagement": 45.0,
+          "youtube_position": 63,
+          "google_trends_rank": 48.0,
+          "tiktok_hashtag": 48.0,
+          "engagement_potential": 55.0,
+          "growth_score": 66.5,
+          "competition_score": 50.0,
+          "saturation_score": 50.0,
+          "creator_opportunity_score": 57.0,
+          "cross_source_boost": 0.0
+        }
+      },
+      "created_at": "2026-12-27T17:45:55.793931+00:00"
+    },
+    {
+      "title": "Guess The Flag",
+      "category": "Entertainment",
+      "description": "YouTube viral signal — Entertainment creators (US), feed position #2",
+      "source": "youtube_trending",
+      "id": "c3ced646-4a59-49ee-916b-365287996bcf",
+      "viral_score": 56,
+      "confidence_score": 63,
+      "growth_velocity": "Moderate",
+      "competition_level": "High",
+      "saturation_risk": "Medium",
+      "best_platform": "YouTube",
+      "thumbnail_text": "NEW VIRAL TREND",
+      "hashtags": [
+        "#Guess",
+        "#The",
+        "#Flag",
+        "#Entertainment",
+        "#ViralVideo",
+        "#Trending",
+        "#YouTube",
+        "#ViralScope"
+      ],
+      "hook_ideas": [
+        "Nobody expected Guess The Flag to explode",
+        "This Guess The Flag trend is everywhere",
+        "I tried Guess The Flag for 7 days — here's what happened"
+      ],
+      "ai_analysis": "'Guess The Flag' shows moderate growth on YouTube with viral score 56/99. Competition is high and saturation risk is medium. Monitor momentum and test 2–3 content angles before scaling.",
+      "creator_insights": [
+        "Growth velocity is Moderate — publish within 48h to ride the wave",
+        "Competition is High — differentiate with a unique POV or niche angle",
+        "Saturation risk is Medium — find a micro-niche sub-angle to avoid saturation",
+        "Primary platform signal: YouTube — optimize format for that algorithm"
+      ],
+      "raw_signals": {
+        "channel_id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+        "region": "US",
+        "feed_position": 2,
+        "video_id": "_ZUqEla8nko",
+        "signal_type": "video_trend",
+        "velocity_hint": "high",
+        "source_mentions": 1,
+        "merged_sources": [
+          "youtube_trending"
+        ],
+        "scoring": {
+          "keyword_popularity": 58.0,
+          "trend_velocity": 84,
+          "reddit_engagement": 45.0,
+          "youtube_position": 79,
+          "google_trends_rank": 48.0,
+          "tiktok_hashtag": 48.0,
+          "engagement_potential": 54.0,
+          "growth_score": 68.9,
+          "competition_score": 68.0,
+          "saturation_score": 46.0,
+          "creator_opportunity_score": 54.8,
+          "cross_source_boost": 0.0
+        }
+      },
+      "created_at": "2026-12-27T17:45:55.810459+00:00"
+    },
+    {
+      "title": "Beast Games: Season 3",
+      "category": "Entertainment",
+      "description": "YouTube viral signal — Entertainment creators (US), feed position #3",
+      "source": "youtube_trending",
+      "id": "feecb09a-e6ac-4f27-8ac5-f9c88150b6dd",
+      "viral_score": 56,
+      "confidence_score": 63,
+      "growth_velocity": "Moderate",
+      "competition_level": "High",
+      "saturation_risk": "Low",
+      "best_platform": "YouTube",
+      "thumbnail_text": "GOING VIRAL NOW",
+      "hashtags": [
+        "#Beast",
+        "#Games",
+        "#Season",
+        "#Entertainment",
+        "#ViralVideo",
+        "#Trending",
+        "#YouTube",
+        "#ViralScope"
+      ],
+      "hook_ideas": [
+        "The Beast Games Season trend creators don't want you to miss",
+        "Stop scrolling — Beast Games Season is the next viral wave",
+        "POV: Beast Games Season changed everything"
+      ],
+      "ai_analysis": "'Beast Games Season' shows moderate growth on YouTube with viral score 56/99. Competition is high and saturation risk is low. Monitor momentum and test 2–3 content angles before scaling.",
+      "creator_insights": [
+        "Growth velocity is Moderate — publish within 48h to ride the wave",
+        "Competition is High — differentiate with a unique POV or niche angle",
+        "Saturation risk is Low — move fast before the niche fills up",
+        "Primary platform signal: YouTube — optimize format for that algorithm"
+      ],
+      "raw_signals": {
+        "channel_id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+        "region": "US",
+        "feed_position": 3,
+        "video_id": "eWpr7qU8hJs",
+        "signal_type": "video_trend",
+        "velocity_hint": "high",
+        "source_mentions": 1,
+        "merged_sources": [
+          "youtube_trending"
+        ],
+        "scoring": {
+          "keyword_popularity": 62.0,
+          "trend_velocity": 84,
+          "reddit_engagement": 45.0,
+          "youtube_position": 71,
+          "google_trends_rank": 48.0,
+          "tiktok_hashtag": 48.0,
+          "engagement_potential": 55.0,
+          "growth_score": 67.7,
+          "competition_score": 68.0,
+          "saturation_score": 38.0,
+          "creator_opportunity_score": 56.2,
+          "cross_source_boost": 0.0
+        }
+      },
+      "created_at": "2026-12-27T17:45:55.810476+00:00"
+    },
+    {
+      "title": "I Recreated Video Games in Real Life",
+      "category": "Entertainment",
+      "description": "YouTube viral signal — Entertainment creators (US), feed position #4",
+      "source": "youtube_trending",
+      "id": "fe3df2e6-7585-486a-bf0a-dca61c85d370",
+      "viral_score": 56,
+      "confidence_score": 63,
+      "growth_velocity": "Moderate",
+      "competition_level": "High",
+      "saturation_risk": "Low",
+      "best_platform": "YouTube",
+      "thumbnail_text": "GOING VIRAL NOW",
+      "hashtags": [
+        "#Recreated",
+        "#Video",
+        "#Games",
+        "#Entertainment",
+        "#ViralVideo",
+        "#Trending",
+        "#YouTube",
+        "#ViralScope"
+      ],
+      "hook_ideas": [
+        "The Recreated Video Games trend creators don't want you to miss",
+        "Stop scrolling — Recreated Video Games is the next viral wave",
+        "POV: Recreated Video Games changed everything"
+      ],
+      "ai_analysis": "'Recreated Video Games' shows moderate growth on YouTube with viral score 56/99. Competition is high and saturation risk is low. Monitor momentum and test 2–3 content angles before scaling.",
+      "creator_insights": [
+        "Growth velocity is Moderate — publish within 48h to ride the wave",
+        "Competition is High — differentiate with a unique POV or niche angle",
+        "Saturation risk is Low — move fast before the niche fills up",
+        "Primary platform signal: YouTube — optimize format for that algorithm"
+      ],
+      "raw_signals": {
+        "channel_id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+        "region": "US",
+        "feed_position": 4,
+        "video_id": "hUYP14z7zOQ",
+        "signal_type": "video_trend",
+        "velocity_hint": "high",
+        "source_mentions": 1,
+        "merged_sources": [
+          "youtube_trending"
+        ],
+        "scoring": {
+          "keyword_popularity": 70.0,
+          "trend_velocity": 84,
+          "reddit_engagement": 45.0,
+          "youtube_position": 63,
+          "google_trends_rank": 48.0,
+          "tiktok_hashtag": 48.0,
+          "engagement_potential": 57.0,
+          "growth_score": 66.5,
+          "competition_score": 68.0,
+          "saturation_score": 40.0,
+          "creator_opportunity_score": 55.9,
+          "cross_source_boost": 0.0
+        }
+      },
+      "created_at": "2026-12-27T17:45:55.810492+00:00"
+    },
+    {
+      "title": "My new OS LimonOS my hobby",
       "category": "Emerging",
       "description": "Early-stage creator opportunity signal",
       "source": "emerging_creator_topics",
-      "id": "eb9827e0-b5b6-4e25-9c4e-580a838c0852",
+      "id": "ac5250ea-b2d0-4531-85e8-6b65ab8370ed",
       "viral_score": 56,
       "confidence_score": 55,
       "growth_velocity": "Moderate",
       "competition_level": "Low",
       "saturation_risk": "Low",
       "best_platform": "Multi-Platform",
-      "thumbnail_text": "NEW VIRAL TREND",
+      "thumbnail_text": "GOING VIRAL NOW",
       "hashtags": [
-        "#Group",
-        "#Income",
+        "#new",
+        "#LimonOS",
+        "#hobby",
         "#EmergingTrend",
         "#EarlyMover",
         "#NicheContent",
@@ -2389,11 +3483,11 @@
         "#ViralScope"
       ],
       "hook_ideas": [
-        "Nobody expected Group Income to explode",
-        "This Group Income trend is everywhere",
-        "I tried Group Income for 7 days — here's what happened"
+        "The new LimonOS hobby trend creators don't want you to miss",
+        "Stop scrolling — new LimonOS hobby is the next viral wave",
+        "POV: new LimonOS hobby changed everything"
       ],
-      "ai_analysis": "'Group Income' shows moderate growth on Multi-Platform with viral score 56/99. Competition is low and saturation risk is low. Monitor momentum and test 2–3 content angles before scaling.",
+      "ai_analysis": "'new LimonOS hobby' shows moderate growth on Multi-Platform with viral score 56/99. Competition is low and saturation risk is low. Monitor momentum and test 2–3 content angles before scaling.",
       "creator_insights": [
         "Growth velocity is Moderate — publish within 48h to ride the wave",
         "Competition is Low — differentiate with a unique POV or niche angle",
@@ -2402,7 +3496,7 @@
       ],
       "raw_signals": {
         "signal_type": "emerging_news",
-        "feed": "https://hnrss.org/newest?q=faceless+channel+OR+passive+income+creator",
+        "feed": "https://hnrss.org/newest?q=emerging+creator+OR+new+niche+OR+untapped",
         "source_mentions": 1,
         "merged_sources": [
           "emerging_creator_topics"
@@ -2417,19 +3511,136 @@
           "engagement_potential": 54.0,
           "growth_score": 64.7,
           "competition_score": 28.0,
-          "saturation_score": 34.0,
-          "creator_opportunity_score": 63.7,
+          "saturation_score": 27.0,
+          "creator_opportunity_score": 65.1,
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:14:09.460722+00:00"
+      "created_at": "2026-12-27T17:46:18.273481+00:00"
+    },
+    {
+      "title": "Ranking S A B C is the new AI slop?",
+      "category": "Emerging",
+      "description": "Early-stage creator opportunity signal",
+      "source": "emerging_creator_topics",
+      "id": "a4aa3e56-a3b8-4f56-9d34-e66a814562a0",
+      "viral_score": 56,
+      "confidence_score": 55,
+      "growth_velocity": "Moderate",
+      "competition_level": "Low",
+      "saturation_risk": "Low",
+      "best_platform": "Multi-Platform",
+      "thumbnail_text": "THIS IS BLOWING UP",
+      "hashtags": [
+        "#Ranking",
+        "#the",
+        "#new",
+        "#EmergingTrend",
+        "#EarlyMover",
+        "#NicheContent",
+        "#ContentCreator",
+        "#ViralScope"
+      ],
+      "hook_ideas": [
+        "POV: Ranking the new changed everything",
+        "Nobody expected Ranking the new to explode",
+        "This Ranking the new trend is everywhere"
+      ],
+      "ai_analysis": "'Ranking the new' shows moderate growth on Multi-Platform with viral score 56/99. Competition is low and saturation risk is low. Monitor momentum and test 2–3 content angles before scaling.",
+      "creator_insights": [
+        "Growth velocity is Moderate — publish within 48h to ride the wave",
+        "Competition is Low — differentiate with a unique POV or niche angle",
+        "Saturation risk is Low — move fast before the niche fills up",
+        "Primary platform signal: Multi-Platform — optimize format for that algorithm"
+      ],
+      "raw_signals": {
+        "signal_type": "emerging_news",
+        "feed": "https://hnrss.org/newest?q=emerging+creator+OR+new+niche+OR+untapped",
+        "source_mentions": 1,
+        "merged_sources": [
+          "emerging_creator_topics"
+        ],
+        "scoring": {
+          "keyword_popularity": 58.0,
+          "trend_velocity": 86,
+          "reddit_engagement": 45.0,
+          "youtube_position": 45.0,
+          "google_trends_rank": 48.0,
+          "tiktok_hashtag": 48.0,
+          "engagement_potential": 54.0,
+          "growth_score": 64.7,
+          "competition_score": 28.0,
+          "saturation_score": 27.0,
+          "creator_opportunity_score": 65.1,
+          "cross_source_boost": 0.0
+        }
+      },
+      "created_at": "2026-12-27T17:46:18.273488+00:00"
+    },
+    {
+      "title": "Creative Tools",
+      "category": "Short-Form",
+      "description": "TikTok discovery trend: Creative Tools",
+      "source": "tiktok_discovery",
+      "id": "95158330-1edf-43ea-8590-8f4cc3af41e8",
+      "viral_score": 56,
+      "confidence_score": 52,
+      "growth_velocity": "Moderate",
+      "competition_level": "Medium",
+      "saturation_risk": "Low",
+      "best_platform": "TikTok",
+      "thumbnail_text": "CREATIVE TOOLS",
+      "hashtags": [
+        "#Creative",
+        "#Tools",
+        "#Shorts",
+        "#Reels",
+        "#FYP",
+        "#Viral",
+        "#TikTok",
+        "#ViralScope"
+      ],
+      "hook_ideas": [
+        "Stop scrolling — Creative Tools is the next viral wave",
+        "POV: Creative Tools changed everything",
+        "Nobody expected Creative Tools to explode"
+      ],
+      "ai_analysis": "'Creative Tools' shows moderate growth on TikTok with viral score 56/99. Competition is medium and saturation risk is low. Monitor momentum and test 2–3 content angles before scaling.",
+      "creator_insights": [
+        "Growth velocity is Moderate — publish within 48h to ride the wave",
+        "Competition is Medium — differentiate with a unique POV or niche angle",
+        "Saturation risk is Low — move fast before the niche fills up",
+        "Primary platform signal: TikTok — optimize format for that algorithm"
+      ],
+      "raw_signals": {
+        "signal_type": "page_heading",
+        "source_mentions": 1,
+        "merged_sources": [
+          "tiktok_discovery"
+        ],
+        "scoring": {
+          "keyword_popularity": 58.0,
+          "trend_velocity": 65,
+          "reddit_engagement": 45.0,
+          "youtube_position": 45.0,
+          "google_trends_rank": 48.0,
+          "tiktok_hashtag": 58,
+          "engagement_potential": 54.0,
+          "growth_score": 57.2,
+          "competition_score": 50.0,
+          "saturation_score": 37.0,
+          "creator_opportunity_score": 56.1,
+          "cross_source_boost": 0.0
+        }
+      },
+      "created_at": "2026-12-27T17:45:57.605893+00:00"
     },
     {
       "title": "1-Minute Life Hacks",
       "category": "Short-Form",
       "description": "Quick actionable tips with instant visual payoff",
       "source": "shorts_reels_niches",
-      "id": "fb7c19ee-f754-4d78-a767-5925adc04f72",
+      "id": "c007ec51-e319-4c6e-ba43-d342f1443677",
       "viral_score": 55,
       "confidence_score": 53,
       "growth_velocity": "Moderate",
@@ -2482,14 +3693,14 @@
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:14:06.013774+00:00"
+      "created_at": "2026-12-27T17:46:02.537155+00:00"
     },
     {
       "title": "Oddly Satisfying Clips",
       "category": "Entertainment",
       "description": "ASMR-adjacent content with loop-worthy appeal",
       "source": "shorts_reels_niches",
-      "id": "76b6d2a2-ae9f-4f36-9689-97d9bb172488",
+      "id": "7adcc863-8047-48e6-9341-c2e48e6af7ce",
       "viral_score": 55,
       "confidence_score": 53,
       "growth_velocity": "Moderate",
@@ -2541,14 +3752,14 @@
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:14:06.013808+00:00"
+      "created_at": "2026-12-27T17:46:02.537175+00:00"
     },
     {
       "title": "Budget Meal Prep",
       "category": "Food",
       "description": "Cost-conscious cooking content with shareability",
       "source": "shorts_reels_niches",
-      "id": "5e4042ac-f6b2-4934-b6f2-ffb06e3b6881",
+      "id": "3a346c87-15e9-4e6c-a8e5-a06123a0f627",
       "viral_score": 55,
       "confidence_score": 53,
       "growth_velocity": "Moderate",
@@ -2600,14 +3811,137 @@
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:14:06.013834+00:00"
+      "created_at": "2026-12-27T17:46:02.537188+00:00"
+    },
+    {
+      "title": "I Failed",
+      "category": "Gaming",
+      "description": "YouTube viral signal — Gaming creators (US), feed position #3",
+      "source": "youtube_trending",
+      "id": "f4794e8e-e4ff-4729-9fa2-1b9a0d4fc862",
+      "viral_score": 54,
+      "confidence_score": 62,
+      "growth_velocity": "Moderate",
+      "competition_level": "High",
+      "saturation_risk": "Medium",
+      "best_platform": "YouTube",
+      "thumbnail_text": "EVERYONE IS TRYING THIS",
+      "hashtags": [
+        "#Failed",
+        "#Gaming",
+        "#Gamer",
+        "#Gameplay",
+        "#YouTube",
+        "#ViralScope"
+      ],
+      "hook_ideas": [
+        "This Failed trend is everywhere",
+        "I tried Failed for 7 days — here's what happened",
+        "Why Failed is blowing up right now"
+      ],
+      "ai_analysis": "'Failed' shows moderate growth on YouTube with viral score 54/99. Competition is high and saturation risk is medium. Monitor momentum and test 2–3 content angles before scaling.",
+      "creator_insights": [
+        "Growth velocity is Moderate — publish within 48h to ride the wave",
+        "Competition is High — differentiate with a unique POV or niche angle",
+        "Saturation risk is Medium — find a micro-niche sub-angle to avoid saturation",
+        "Primary platform signal: YouTube — optimize format for that algorithm"
+      ],
+      "raw_signals": {
+        "channel_id": "UC-lHJZR3Gqxm24_Vd_AJ5Yw",
+        "region": "US",
+        "feed_position": 3,
+        "video_id": "I7IaqRJMi9w",
+        "signal_type": "video_trend",
+        "velocity_hint": "high",
+        "source_mentions": 1,
+        "merged_sources": [
+          "youtube_trending"
+        ],
+        "scoring": {
+          "keyword_popularity": 54.0,
+          "trend_velocity": 84,
+          "reddit_engagement": 45.0,
+          "youtube_position": 71,
+          "google_trends_rank": 48.0,
+          "tiktok_hashtag": 48.0,
+          "engagement_potential": 53.0,
+          "growth_score": 67.7,
+          "competition_score": 68.0,
+          "saturation_score": 49.0,
+          "creator_opportunity_score": 53.5,
+          "cross_source_boost": 0.0
+        }
+      },
+      "created_at": "2026-12-27T17:45:55.825553+00:00"
+    },
+    {
+      "title": "I Google Myself..",
+      "category": "Gaming",
+      "description": "YouTube viral signal — Gaming creators (US), feed position #4",
+      "source": "youtube_trending",
+      "id": "18b0d72e-5ca5-48a9-a3e5-80a690bc6ca9",
+      "viral_score": 54,
+      "confidence_score": 62,
+      "growth_velocity": "Moderate",
+      "competition_level": "High",
+      "saturation_risk": "Low",
+      "best_platform": "YouTube",
+      "thumbnail_text": "GOOGLE MYSELF",
+      "hashtags": [
+        "#Google",
+        "#Myself",
+        "#Gaming",
+        "#Gamer",
+        "#Gameplay",
+        "#YouTube",
+        "#ViralScope"
+      ],
+      "hook_ideas": [
+        "Stop scrolling — Google Myself is the next viral wave",
+        "POV: Google Myself changed everything",
+        "Nobody expected Google Myself to explode"
+      ],
+      "ai_analysis": "'Google Myself' shows moderate growth on YouTube with viral score 54/99. Competition is high and saturation risk is low. Monitor momentum and test 2–3 content angles before scaling.",
+      "creator_insights": [
+        "Growth velocity is Moderate — publish within 48h to ride the wave",
+        "Competition is High — differentiate with a unique POV or niche angle",
+        "Saturation risk is Low — move fast before the niche fills up",
+        "Primary platform signal: YouTube — optimize format for that algorithm"
+      ],
+      "raw_signals": {
+        "channel_id": "UC-lHJZR3Gqxm24_Vd_AJ5Yw",
+        "region": "US",
+        "feed_position": 4,
+        "video_id": "U6I5PkZjWZU",
+        "signal_type": "video_trend",
+        "velocity_hint": "high",
+        "source_mentions": 1,
+        "merged_sources": [
+          "youtube_trending"
+        ],
+        "scoring": {
+          "keyword_popularity": 58.0,
+          "trend_velocity": 84,
+          "reddit_engagement": 45.0,
+          "youtube_position": 63,
+          "google_trends_rank": 48.0,
+          "tiktok_hashtag": 48.0,
+          "engagement_potential": 54.0,
+          "growth_score": 66.5,
+          "competition_score": 68.0,
+          "saturation_score": 43.0,
+          "creator_opportunity_score": 54.6,
+          "cross_source_boost": 0.0
+        }
+      },
+      "created_at": "2026-12-27T17:45:55.825562+00:00"
     },
     {
       "title": "Productivity Desk Setups",
       "category": "Lifestyle",
       "description": "Workspace optimization content with aspirational appeal",
       "source": "shorts_reels_niches",
-      "id": "64405ed5-cef3-4a7b-bfc4-1900ef6e224f",
+      "id": "85b078ec-8f7e-4624-b33b-a2960cbb025e",
       "viral_score": 54,
       "confidence_score": 53,
       "growth_velocity": "Moderate",
@@ -2659,14 +3993,14 @@
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:14:06.013860+00:00"
+      "created_at": "2026-12-27T17:46:02.537198+00:00"
     },
     {
       "title": "Fitness Challenge Series",
       "category": "Fitness",
       "description": "30-day challenge content with built-in retention",
       "source": "shorts_reels_niches",
-      "id": "0d23880a-15a8-420c-8ff0-172cb6a39752",
+      "id": "25146ced-e503-4054-864d-a89d1bc0e6d5",
       "viral_score": 54,
       "confidence_score": 53,
       "growth_velocity": "Moderate",
@@ -2718,14 +4052,14 @@
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:14:06.013882+00:00"
+      "created_at": "2026-12-27T17:46:02.537208+00:00"
     },
     {
       "title": "Glow Up Transformations",
       "category": "Beauty",
       "description": "Before/after aesthetic transformations",
       "source": "shorts_reels_niches",
-      "id": "3e8827de-95f1-49a1-ab31-988ac5d1853b",
+      "id": "5d99694d-e711-47ea-a437-052834be99c4",
       "viral_score": 53,
       "confidence_score": 52,
       "growth_velocity": "Moderate",
@@ -2776,14 +4110,14 @@
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:14:06.013848+00:00"
+      "created_at": "2026-12-27T17:46:02.537193+00:00"
     },
     {
       "title": "ChatGPT Workflow Tutorials",
       "category": "Creator",
       "description": "Step-by-step AI productivity content for creators",
       "source": "ai_creator_trends",
-      "id": "d6d3b6f0-0059-4a6f-9da3-55cd2b651b26",
+      "id": "4f39ca42-672c-4657-8507-22463999ef6f",
       "viral_score": 53,
       "confidence_score": 51,
       "growth_velocity": "Moderate",
@@ -2835,14 +4169,14 @@
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:14:01.389538+00:00"
+      "created_at": "2026-12-27T17:46:24.824254+00:00"
     },
     {
       "title": "UGC Brand Deal Negotiation",
       "category": "Creator",
       "description": "Creators sharing sponsorship rate transparency",
       "source": "ai_creator_trends",
-      "id": "b68091bb-3c6a-4f14-b50e-b1a955dd12d9",
+      "id": "b5aebf73-23ed-4d0e-ba7b-340801db128e",
       "viral_score": 53,
       "confidence_score": 51,
       "growth_velocity": "Moderate",
@@ -2894,14 +4228,14 @@
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:14:01.389631+00:00"
+      "created_at": "2026-12-27T17:46:24.824290+00:00"
     },
     {
       "title": "AI Avatar Channels",
       "category": "Creator",
       "description": "Faceless AI-generated presenter channels gaining traction",
       "source": "ai_creator_trends",
-      "id": "cb757748-0199-45ea-b48b-bf295ec04324",
+      "id": "afcddf75-e821-48bb-be69-6d28cf4dca93",
       "viral_score": 51,
       "confidence_score": 50,
       "growth_velocity": "Moderate",
@@ -2952,14 +4286,486 @@
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:14:01.389490+00:00"
+      "created_at": "2026-12-27T17:46:24.824234+00:00"
+    },
+    {
+      "title": "Weaponized AI makes cybersecurity my top play in 2027 – investor Rick Heitzmann",
+      "category": "Creator",
+      "description": "<p>A tech investor known for his early stakes in Airbnb and Shopify lists cybersecurity as his top play going into the new year.<p>FirstMark Capital founder and partner Rick Heitzmann has aggressive i",
+      "source": "ai_creator_trends",
+      "id": "7b1b303c-b71d-4db6-83df-e9137f3f2d07",
+      "viral_score": 47,
+      "confidence_score": 49,
+      "growth_velocity": "Moderate",
+      "competition_level": "Medium",
+      "saturation_risk": "Medium",
+      "best_platform": "Multi-Platform",
+      "thumbnail_text": "YOU NEED TO SEE THIS",
+      "hashtags": [
+        "#Weaponized",
+        "#makes",
+        "#cybersecurity",
+        "#ContentCreator",
+        "#CreatorEconomy",
+        "#GoViral",
+        "#ViralScope"
+      ],
+      "hook_ideas": [
+        "I tried Weaponized makes cybersecurity for 7 days — here's what happened",
+        "Why Weaponized makes cybersecurity is blowing up right now",
+        "The Weaponized makes cybersecurity trend creators don't want you to miss"
+      ],
+      "ai_analysis": "'Weaponized makes cybersecurity' shows moderate growth on Multi-Platform with viral score 47/99. Competition is medium and saturation risk is medium. Monitor momentum and test 2–3 content angles before scaling.",
+      "creator_insights": [
+        "Growth velocity is Moderate — publish within 48h to ride the wave",
+        "Competition is Medium — differentiate with a unique POV or niche angle",
+        "Saturation risk is Medium — find a micro-niche sub-angle to avoid saturation",
+        "Primary platform signal: Multi-Platform — optimize format for that algorithm"
+      ],
+      "raw_signals": {
+        "signal_type": "ai_news",
+        "feed": "https://hnrss.org/newest?q=AI+video+OR+AI+content+OR+faceless+channel",
+        "velocity_hint": "moderate",
+        "source_mentions": 1,
+        "merged_sources": [
+          "ai_creator_trends"
+        ],
+        "scoring": {
+          "keyword_popularity": 70.0,
+          "trend_velocity": 68,
+          "reddit_engagement": 45.0,
+          "youtube_position": 45.0,
+          "google_trends_rank": 48.0,
+          "tiktok_hashtag": 48.0,
+          "engagement_potential": 57.0,
+          "growth_score": 56.6,
+          "competition_score": 50.0,
+          "saturation_score": 45.0,
+          "creator_opportunity_score": 55.0,
+          "cross_source_boost": 0.0
+        }
+      },
+      "created_at": "2026-12-27T17:46:05.922860+00:00"
+    },
+    {
+      "title": "AI agent swarm and a terminated 18-year family YouTube archive",
+      "category": "Creator",
+      "description": "<p>Article URL: <a href=\"https://channel-recovery.apps.grok.bot\">https://channel-recovery.apps.grok.bot</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51075602\">https://news.yc",
+      "source": "ai_creator_trends",
+      "id": "cb191700-295c-498b-996f-26b8139e1af8",
+      "viral_score": 47,
+      "confidence_score": 49,
+      "growth_velocity": "Moderate",
+      "competition_level": "Medium",
+      "saturation_risk": "Low",
+      "best_platform": "Multi-Platform",
+      "thumbnail_text": "EVERYONE IS TRYING THIS",
+      "hashtags": [
+        "#agent",
+        "#swarm",
+        "#and",
+        "#ContentCreator",
+        "#CreatorEconomy",
+        "#GoViral",
+        "#ViralScope"
+      ],
+      "hook_ideas": [
+        "This agent swarm and trend is everywhere",
+        "I tried agent swarm and for 7 days — here's what happened",
+        "Why agent swarm and is blowing up right now"
+      ],
+      "ai_analysis": "'agent swarm and' shows moderate growth on Multi-Platform with viral score 47/99. Competition is medium and saturation risk is low. Monitor momentum and test 2–3 content angles before scaling.",
+      "creator_insights": [
+        "Growth velocity is Moderate — publish within 48h to ride the wave",
+        "Competition is Medium — differentiate with a unique POV or niche angle",
+        "Saturation risk is Low — move fast before the niche fills up",
+        "Primary platform signal: Multi-Platform — optimize format for that algorithm"
+      ],
+      "raw_signals": {
+        "signal_type": "ai_news",
+        "feed": "https://hnrss.org/newest?q=creator+economy+OR+YouTube+Shorts+OR+monetization",
+        "velocity_hint": "moderate",
+        "source_mentions": 1,
+        "merged_sources": [
+          "ai_creator_trends"
+        ],
+        "scoring": {
+          "keyword_popularity": 70.0,
+          "trend_velocity": 68,
+          "reddit_engagement": 45.0,
+          "youtube_position": 45.0,
+          "google_trends_rank": 48.0,
+          "tiktok_hashtag": 48.0,
+          "engagement_potential": 57.0,
+          "growth_score": 56.6,
+          "competition_score": 50.0,
+          "saturation_score": 44.0,
+          "creator_opportunity_score": 55.2,
+          "cross_source_boost": 0.0
+        }
+      },
+      "created_at": "2026-12-27T17:46:14.552173+00:00"
+    },
+    {
+      "title": "Show HN: LibreShorts – Open-source portrait YouTube Shorts viewer for Android",
+      "category": "Creator",
+      "description": "<p>Article URL: <a href=\"https://github.com/harvatechs/LibreShorts\">https://github.com/harvatechs/LibreShorts</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51072393\">https://n",
+      "source": "ai_creator_trends",
+      "id": "6fa97015-3ed7-4b16-b3eb-152b0b4aa127",
+      "viral_score": 47,
+      "confidence_score": 49,
+      "growth_velocity": "Moderate",
+      "competition_level": "Medium",
+      "saturation_risk": "Low",
+      "best_platform": "Multi-Platform",
+      "thumbnail_text": "EVERYONE IS TRYING THIS",
+      "hashtags": [
+        "#Show",
+        "#LibreShorts",
+        "#Opensource",
+        "#ContentCreator",
+        "#CreatorEconomy",
+        "#GoViral",
+        "#ViralScope"
+      ],
+      "hook_ideas": [
+        "This Show LibreShorts Open-source trend is everywhere",
+        "I tried Show LibreShorts Open-source for 7 days — here's what happened",
+        "Why Show LibreShorts Open-source is blowing up right now"
+      ],
+      "ai_analysis": "'Show LibreShorts Open-source' shows moderate growth on Multi-Platform with viral score 47/99. Competition is medium and saturation risk is low. Monitor momentum and test 2–3 content angles before scaling.",
+      "creator_insights": [
+        "Growth velocity is Moderate — publish within 48h to ride the wave",
+        "Competition is Medium — differentiate with a unique POV or niche angle",
+        "Saturation risk is Low — move fast before the niche fills up",
+        "Primary platform signal: Multi-Platform — optimize format for that algorithm"
+      ],
+      "raw_signals": {
+        "signal_type": "ai_news",
+        "feed": "https://hnrss.org/newest?q=creator+economy+OR+YouTube+Shorts+OR+monetization",
+        "velocity_hint": "moderate",
+        "source_mentions": 1,
+        "merged_sources": [
+          "ai_creator_trends"
+        ],
+        "scoring": {
+          "keyword_popularity": 70.0,
+          "trend_velocity": 68,
+          "reddit_engagement": 45.0,
+          "youtube_position": 45.0,
+          "google_trends_rank": 48.0,
+          "tiktok_hashtag": 48.0,
+          "engagement_potential": 57.0,
+          "growth_score": 56.6,
+          "competition_score": 50.0,
+          "saturation_score": 39.0,
+          "creator_opportunity_score": 56.2,
+          "cross_source_boost": 0.0
+        }
+      },
+      "created_at": "2026-12-27T17:46:14.552192+00:00"
+    },
+    {
+      "title": "Unto This Last and Other Essays on Political Economy, by John Ruskin",
+      "category": "Creator",
+      "description": "<p>Article URL: <a href=\"https://www.gutenberg.org/files/36541/36541-h/36541-h.htm\">https://www.gutenberg.org/files/36541/36541-h/36541-h.htm</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator",
+      "source": "ai_creator_trends",
+      "id": "0811cc62-db15-4fb4-8d07-03217be4a2c1",
+      "viral_score": 47,
+      "confidence_score": 49,
+      "growth_velocity": "Moderate",
+      "competition_level": "Medium",
+      "saturation_risk": "Medium",
+      "best_platform": "Multi-Platform",
+      "thumbnail_text": "THIS IS BLOWING UP",
+      "hashtags": [
+        "#Unto",
+        "#This",
+        "#Last",
+        "#ContentCreator",
+        "#CreatorEconomy",
+        "#GoViral",
+        "#ViralScope"
+      ],
+      "hook_ideas": [
+        "POV: Unto This Last changed everything",
+        "Nobody expected Unto This Last to explode",
+        "This Unto This Last trend is everywhere"
+      ],
+      "ai_analysis": "'Unto This Last' shows moderate growth on Multi-Platform with viral score 47/99. Competition is medium and saturation risk is medium. Monitor momentum and test 2–3 content angles before scaling.",
+      "creator_insights": [
+        "Growth velocity is Moderate — publish within 48h to ride the wave",
+        "Competition is Medium — differentiate with a unique POV or niche angle",
+        "Saturation risk is Medium — find a micro-niche sub-angle to avoid saturation",
+        "Primary platform signal: Multi-Platform — optimize format for that algorithm"
+      ],
+      "raw_signals": {
+        "signal_type": "ai_news",
+        "feed": "https://hnrss.org/newest?q=creator+economy+OR+YouTube+Shorts+OR+monetization",
+        "velocity_hint": "moderate",
+        "source_mentions": 1,
+        "merged_sources": [
+          "ai_creator_trends"
+        ],
+        "scoring": {
+          "keyword_popularity": 70.0,
+          "trend_velocity": 68,
+          "reddit_engagement": 45.0,
+          "youtube_position": 45.0,
+          "google_trends_rank": 48.0,
+          "tiktok_hashtag": 48.0,
+          "engagement_potential": 57.0,
+          "growth_score": 56.6,
+          "competition_score": 50.0,
+          "saturation_score": 46.0,
+          "creator_opportunity_score": 54.8,
+          "cross_source_boost": 0.0
+        }
+      },
+      "created_at": "2026-12-27T17:46:14.552199+00:00"
+    },
+    {
+      "title": "Radiance: Local AI inference engine for AMD GPUs",
+      "category": "Creator",
+      "description": "<p>Article URL: <a href=\"https://git.stilldeadco.de/radiance/radiance-ro\">https://git.stilldeadco.de/radiance/radiance-ro</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=5107624",
+      "source": "ai_creator_trends",
+      "id": "93d06c65-513f-4e47-a6a6-bb495df91171",
+      "viral_score": 46,
+      "confidence_score": 49,
+      "growth_velocity": "Moderate",
+      "competition_level": "Medium",
+      "saturation_risk": "Medium",
+      "best_platform": "Multi-Platform",
+      "thumbnail_text": "TREND ALERT",
+      "hashtags": [
+        "#Radiance",
+        "#Local",
+        "#inference",
+        "#ContentCreator",
+        "#CreatorEconomy",
+        "#GoViral",
+        "#ViralScope"
+      ],
+      "hook_ideas": [
+        "Why Radiance Local inference is blowing up right now",
+        "The Radiance Local inference trend creators don't want you to miss",
+        "Stop scrolling — Radiance Local inference is the next viral wave"
+      ],
+      "ai_analysis": "'Radiance Local inference' shows moderate growth on Multi-Platform with viral score 46/99. Competition is medium and saturation risk is medium. Monitor momentum and test 2–3 content angles before scaling.",
+      "creator_insights": [
+        "Growth velocity is Moderate — publish within 48h to ride the wave",
+        "Competition is Medium — differentiate with a unique POV or niche angle",
+        "Saturation risk is Medium — find a micro-niche sub-angle to avoid saturation",
+        "Primary platform signal: Multi-Platform — optimize format for that algorithm"
+      ],
+      "raw_signals": {
+        "signal_type": "ai_news",
+        "feed": "https://hnrss.org/newest?q=AI+video+OR+AI+content+OR+faceless+channel",
+        "velocity_hint": "moderate",
+        "source_mentions": 1,
+        "merged_sources": [
+          "ai_creator_trends"
+        ],
+        "scoring": {
+          "keyword_popularity": 70.0,
+          "trend_velocity": 68,
+          "reddit_engagement": 45.0,
+          "youtube_position": 45.0,
+          "google_trends_rank": 48.0,
+          "tiktok_hashtag": 48.0,
+          "engagement_potential": 57.0,
+          "growth_score": 56.6,
+          "competition_score": 50.0,
+          "saturation_score": 50.0,
+          "creator_opportunity_score": 54.0,
+          "cross_source_boost": 0.0
+        }
+      },
+      "created_at": "2026-12-27T17:46:05.922822+00:00"
+    },
+    {
+      "title": "Show HN: System Design – I Learnt the Voice AI the Hard Way",
+      "category": "Creator",
+      "description": "<p>Article URL: <a href=\"https://twitter.com/mahimaica/status/2136670868042326197\">https://twitter.com/mahimaica/status/2136670868042326197</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.c",
+      "source": "ai_creator_trends",
+      "id": "188d7770-cdf0-4faa-9e2c-923b19949564",
+      "viral_score": 46,
+      "confidence_score": 49,
+      "growth_velocity": "Moderate",
+      "competition_level": "Medium",
+      "saturation_risk": "Medium",
+      "best_platform": "Multi-Platform",
+      "thumbnail_text": "THIS IS BLOWING UP",
+      "hashtags": [
+        "#Show",
+        "#System",
+        "#Design",
+        "#ContentCreator",
+        "#CreatorEconomy",
+        "#GoViral",
+        "#ViralScope"
+      ],
+      "hook_ideas": [
+        "POV: Show System Design changed everything",
+        "Nobody expected Show System Design to explode",
+        "This Show System Design trend is everywhere"
+      ],
+      "ai_analysis": "'Show System Design' shows moderate growth on Multi-Platform with viral score 46/99. Competition is medium and saturation risk is medium. Monitor momentum and test 2–3 content angles before scaling.",
+      "creator_insights": [
+        "Growth velocity is Moderate — publish within 48h to ride the wave",
+        "Competition is Medium — differentiate with a unique POV or niche angle",
+        "Saturation risk is Medium — find a micro-niche sub-angle to avoid saturation",
+        "Primary platform signal: Multi-Platform — optimize format for that algorithm"
+      ],
+      "raw_signals": {
+        "signal_type": "ai_news",
+        "feed": "https://hnrss.org/newest?q=AI+video+OR+AI+content+OR+faceless+channel",
+        "velocity_hint": "moderate",
+        "source_mentions": 1,
+        "merged_sources": [
+          "ai_creator_trends"
+        ],
+        "scoring": {
+          "keyword_popularity": 70.0,
+          "trend_velocity": 68,
+          "reddit_engagement": 45.0,
+          "youtube_position": 45.0,
+          "google_trends_rank": 48.0,
+          "tiktok_hashtag": 48.0,
+          "engagement_potential": 57.0,
+          "growth_score": 56.6,
+          "competition_score": 50.0,
+          "saturation_score": 50.0,
+          "creator_opportunity_score": 54.0,
+          "cross_source_boost": 0.0
+        }
+      },
+      "created_at": "2026-12-27T17:46:05.922844+00:00"
+    },
+    {
+      "title": "Large AI data centers reach 100 MW in a median of 2.5 years",
+      "category": "Creator",
+      "description": "<p>Article URL: <a href=\"https://epoch.ai/data-insights/ai-data-center-build-times\">https://epoch.ai/data-insights/ai-data-center-build-times</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator",
+      "source": "ai_creator_trends",
+      "id": "88082731-5a3f-447c-89dd-fb1d6dbb316e",
+      "viral_score": 46,
+      "confidence_score": 49,
+      "growth_velocity": "Moderate",
+      "competition_level": "Medium",
+      "saturation_risk": "Medium",
+      "best_platform": "Multi-Platform",
+      "thumbnail_text": "YOU NEED TO SEE THIS",
+      "hashtags": [
+        "#Large",
+        "#data",
+        "#centers",
+        "#ContentCreator",
+        "#CreatorEconomy",
+        "#GoViral",
+        "#ViralScope"
+      ],
+      "hook_ideas": [
+        "I tried Large data centers for 7 days — here's what happened",
+        "Why Large data centers is blowing up right now",
+        "The Large data centers trend creators don't want you to miss"
+      ],
+      "ai_analysis": "'Large data centers' shows moderate growth on Multi-Platform with viral score 46/99. Competition is medium and saturation risk is medium. Monitor momentum and test 2–3 content angles before scaling.",
+      "creator_insights": [
+        "Growth velocity is Moderate — publish within 48h to ride the wave",
+        "Competition is Medium — differentiate with a unique POV or niche angle",
+        "Saturation risk is Medium — find a micro-niche sub-angle to avoid saturation",
+        "Primary platform signal: Multi-Platform — optimize format for that algorithm"
+      ],
+      "raw_signals": {
+        "signal_type": "ai_news",
+        "feed": "https://hnrss.org/newest?q=AI+video+OR+AI+content+OR+faceless+channel",
+        "velocity_hint": "moderate",
+        "source_mentions": 1,
+        "merged_sources": [
+          "ai_creator_trends"
+        ],
+        "scoring": {
+          "keyword_popularity": 70.0,
+          "trend_velocity": 68,
+          "reddit_engagement": 45.0,
+          "youtube_position": 45.0,
+          "google_trends_rank": 48.0,
+          "tiktok_hashtag": 48.0,
+          "engagement_potential": 57.0,
+          "growth_score": 56.6,
+          "competition_score": 50.0,
+          "saturation_score": 47.0,
+          "creator_opportunity_score": 54.6,
+          "cross_source_boost": 0.0
+        }
+      },
+      "created_at": "2026-12-27T17:46:05.922851+00:00"
+    },
+    {
+      "title": "Interview with Ken Silverman, creator of Build (2024)",
+      "category": "Creator",
+      "description": "<p>Article URL: <a href=\"https://www.doomworld.com/forum/topic/145837-back-to-the-past-part-3-interview-with-ken-silverman-creator-of-build-from-technical-details-and-duke-nukem-3d-to-ion-fury/\">https",
+      "source": "ai_creator_trends",
+      "id": "64260b93-a4d1-4daf-a802-33e052624036",
+      "viral_score": 46,
+      "confidence_score": 49,
+      "growth_velocity": "Moderate",
+      "competition_level": "Medium",
+      "saturation_risk": "Medium",
+      "best_platform": "Multi-Platform",
+      "thumbnail_text": "NEW VIRAL TREND",
+      "hashtags": [
+        "#Interview",
+        "#with",
+        "#Ken",
+        "#ContentCreator",
+        "#CreatorEconomy",
+        "#GoViral",
+        "#ViralScope"
+      ],
+      "hook_ideas": [
+        "Nobody expected Interview with Ken to explode",
+        "This Interview with Ken trend is everywhere",
+        "I tried Interview with Ken for 7 days — here's what happened"
+      ],
+      "ai_analysis": "'Interview with Ken' shows moderate growth on Multi-Platform with viral score 46/99. Competition is medium and saturation risk is medium. Monitor momentum and test 2–3 content angles before scaling.",
+      "creator_insights": [
+        "Growth velocity is Moderate — publish within 48h to ride the wave",
+        "Competition is Medium — differentiate with a unique POV or niche angle",
+        "Saturation risk is Medium — find a micro-niche sub-angle to avoid saturation",
+        "Primary platform signal: Multi-Platform — optimize format for that algorithm"
+      ],
+      "raw_signals": {
+        "signal_type": "ai_news",
+        "feed": "https://hnrss.org/newest?q=creator+economy+OR+YouTube+Shorts+OR+monetization",
+        "velocity_hint": "moderate",
+        "source_mentions": 1,
+        "merged_sources": [
+          "ai_creator_trends"
+        ],
+        "scoring": {
+          "keyword_popularity": 70.0,
+          "trend_velocity": 68,
+          "reddit_engagement": 45.0,
+          "youtube_position": 45.0,
+          "google_trends_rank": 48.0,
+          "tiktok_hashtag": 48.0,
+          "engagement_potential": 57.0,
+          "growth_score": 56.6,
+          "competition_score": 50.0,
+          "saturation_score": 49.0,
+          "creator_opportunity_score": 54.2,
+          "cross_source_boost": 0.0
+        }
+      },
+      "created_at": "2026-12-27T17:46:14.552205+00:00"
     },
     {
       "title": "AI Thumbnail A/B Testing",
       "category": "Creator",
       "description": "Creators using automation to optimize click-through rates",
       "source": "ai_creator_trends",
-      "id": "8f30cd1f-bd06-4791-a84d-1f31fd679203",
+      "id": "09b8a4e4-bce0-4694-aaad-0a586117b3f1",
       "viral_score": 45,
       "confidence_score": 46,
       "growth_velocity": "Moderate",
@@ -3010,14 +4816,14 @@
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:14:01.389566+00:00"
+      "created_at": "2026-12-27T17:46:24.824261+00:00"
     },
     {
       "title": "Synthetic Voice Narration",
       "category": "Creator",
       "description": "AI voiceover replacing traditional narration in shorts",
       "source": "ai_creator_trends",
-      "id": "400ad8c0-cdf6-47d9-97ba-8ce6b5e13697",
+      "id": "15fd45fb-f4ae-4a8c-bc90-dd88a3b5a54d",
       "viral_score": 45,
       "confidence_score": 46,
       "growth_velocity": "Moderate",
@@ -3068,14 +4874,14 @@
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:14:01.389590+00:00"
+      "created_at": "2026-12-27T17:46:24.824281+00:00"
     },
     {
       "title": "Prompt Engineering for Creators",
       "category": "Creator",
       "description": "Teaching audiences how to use AI tools effectively",
       "source": "ai_creator_trends",
-      "id": "90fe0636-8c43-41e3-bdb5-617123e874cb",
+      "id": "83b8d893-646a-4323-a1ae-1a890afbdfdc",
       "viral_score": 45,
       "confidence_score": 46,
       "growth_velocity": "Moderate",
@@ -3126,7 +4932,7 @@
           "cross_source_boost": 0.0
         }
       },
-      "created_at": "2026-12-27T04:14:01.389610+00:00"
+      "created_at": "2026-12-27T17:46:24.824286+00:00"
     }
   ]
 }
